@@ -5,7 +5,7 @@
 
 ***
 
-1. Clonando repositório Analisa-Susy:
+1. Clonando repositório Analisa-Susy:<br/>
 	`git@github.com:jnortiz/Analisa-SuSy.git`
 2. No diretório do Analisa-Susy rode o comando abaixo:<br/>
 	`mvn clean install -Dmaven.test.skip=true`
