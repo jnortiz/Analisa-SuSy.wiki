@@ -5,8 +5,8 @@
 
 ***
 
-1. Clone Analisa-Susy:
-	`git clone...`
+1. Clonando repositório Analisa-Susy:
+	`git@github.com:jnortiz/Analisa-SuSy.git`
 2. No diretório do Analisa-Susy rode o comando abaixo:<br/>
 	`mvn clean install -Dmaven.test.skip=true`
 3. Ajustar target do Clang para a localização do CCSM:<br/>
