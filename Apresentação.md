@@ -1,0 +1,2 @@
+# O que é o Analisa-SuSy?
+O **Analisa-SuSy** é uma ferramenta usada por linha de comando (sem interface gráfica) que gera relatórios em formato texto UTF-8 que realiza "análise estática de código" de arquivos texto, cujo seu conteúdo contenha algoritmos feitos na linguagem de programação C.
