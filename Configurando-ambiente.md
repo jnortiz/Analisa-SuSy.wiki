@@ -5,9 +5,10 @@
 
 ***
 
-1. Download do pacote Analisa-Susy:
-	`wget https://www.dropbox.com/s/w6itoxk56dlx29z/Analisa-SuSy.zip?dl=0`
-2. Descompactar no diretório de destino
+1. Clone Analisa-Susy:
+	`git clone...`
+2. No diretório do Analisa-Susy rode o comando abaixo:
+	`mvn clean install -Dmaven.test.skip=true`
 3. Ajustar target do Clang para a localização do CCSM
 	`nano {dir_analisa-susy}/llvm/tools/clang/tools/CMakeList.txt`
 4. Criar destino da build 
