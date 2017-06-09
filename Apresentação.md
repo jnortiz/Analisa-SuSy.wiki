@@ -11,3 +11,4 @@ O **Analisa-SuSy** é uma ferramenta usada por linha de comando (sem interface g
 * Funciona no Linux, Windows e OSX.
 * Você é Professor, Estudante, Desenvolvedor ou Usuário? Veja como você pode contribuir com o projeto.
 
+O público alvo da ferramenta são alunos iniciantes a tecnologia da linguagem C, e que estão necessitando escrever algoritmos para disciplinas ou um trabalho de conclusão de curso.
