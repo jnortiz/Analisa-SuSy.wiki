@@ -7,7 +7,7 @@
 
 1. Clone Analisa-Susy:
 	`git clone...`
-2. No diretório do Analisa-Susy rode o comando abaixo:
+2. No diretório do Analisa-Susy rode o comando abaixo:<br/>
 	`mvn clean install -Dmaven.test.skip=true`
 3. Ajustar target do Clang para a localização do CCSM
 	`nano {dir_analisa-susy}/llvm/tools/clang/tools/CMakeList.txt`
