@@ -1,9 +1,9 @@
-* [Home](https://github.com/jnortiz/Analisa-SuSy/wiki)<br/><br/>
-**Introdução**
+* [Home](https://github.com/jnortiz/Analisa-SuSy/wiki)
+<p>**Introdução**</p>
 * [Apresentação](https://github.com/jnortiz/Analisa-SuSy/wiki/Apresenta%C3%A7%C3%A3o)<br/><br/>
-**Instalação**
+<p>**Instalação**</p>
 * [Configurando ambiente](https://github.com/jnortiz/Analisa-SuSy/wiki/Configurando-ambiente)<br/><br/>
-**Iniciando utilização**
+<p>**Iniciando utilização**</p>
 * [Comandos](https://github.com/jnortiz/Analisa-SuSy/wiki/Comandos)
 * [Como funciona](https://github.com/jnortiz/Analisa-SuSy/wiki/Como-funciona)
 * [Operations](https://github.com/jnortiz/Analisa-SuSy/wiki)
