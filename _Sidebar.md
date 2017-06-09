@@ -1,6 +1,6 @@
 * [Home](https://github.com/jnortiz/Analisa-SuSy/wiki)
 * [Configurando ambiente](https://github.com/jnortiz/Analisa-SuSy/wiki/Configurando-ambiente)
-* [Comandos](https://github.com/jnortiz/Analisa-SuSy/wiki)
+* [Comandos](https://github.com/jnortiz/Analisa-SuSy/wiki/Comandos)
 * [How To Use](https://github.com/jnortiz/Analisa-SuSy/wiki)
 * [Operations](https://github.com/jnortiz/Analisa-SuSy/wiki)
 * [Configuration](https://github.com/jnortiz/Analisa-SuSy/wiki)
