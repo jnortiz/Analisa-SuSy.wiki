@@ -118,5 +118,12 @@
 				: métrica que pode ser utilizada para determinar a distribuição da complexidade do programa entre as funções.
 			</td>
 		</tr>
+<tr>
+			<td>17</td>
+			<td>
+				<strong>HALSTEAD_DIFFICULTY</strong>
+				: Dificuldade Halstead.
+			</td>
+		</tr>
 	</tbody>
 </table>
