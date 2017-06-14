@@ -12,7 +12,4 @@
 * [Operations](https://github.com/jnortiz/Analisa-SuSy/wiki)
 * [Configuration](https://github.com/jnortiz/Analisa-SuSy/wiki)
 * [Metrics](https://github.com/jnortiz/Analisa-SuSy/wiki)
-* [Dashboard](https://github.com/jnortiz/Analisa-SuSy/wiki)
-* [Migration Guide](https://github.com/jnortiz/Analisa-SuSy/wiki)
 * [FAQ : General](https://github.com/jnortiz/Analisa-SuSy/wiki)
-* [FAQ : Operational](https://github.com/jnortiz/Analisa-SuSy/wiki)
