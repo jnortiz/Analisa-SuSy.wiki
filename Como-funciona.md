@@ -1,13 +1,13 @@
 #Exemplo de Saída
 
-A saída pode ser na forma de CSV ou TSV (ideal para processamento) ou uma forma de árvore mais legível para humanos:
+##A saída pode ser na forma de CSV ou TSV (ideal para processamento) ou uma forma de árvore mais legível para humanos:
 
-Global
-Files: 1
-Functions: 2
-IF statements: 6
-ELSE statements: 4
-FOR loops: 1
+#Global
+#Files: 1
+#Functions: 2
+#IF statements: 6
+#ELSE statements: 4
+#FOR loops: 1
 RETURN statements: 3
 WHILE loops: 1
 SWITCH statements: 1
