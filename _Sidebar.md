@@ -7,9 +7,8 @@
 * [Configurando ambiente](https://github.com/jnortiz/Analisa-SuSy/wiki/Configurando-ambiente)<br/>
 
 **Iniciando utilização**
-* [Comandos](https://github.com/jnortiz/Analisa-SuSy/wiki/Comandos)
+* [Métricas](https://github.com/jnortiz/Analisa-SuSy/wiki/Comandos)
 * [Como funciona](https://github.com/jnortiz/Analisa-SuSy/wiki/Como-funciona)
 * [Operations](https://github.com/jnortiz/Analisa-SuSy/wiki)
 * [Configuration](https://github.com/jnortiz/Analisa-SuSy/wiki)
-* [Metrics](https://github.com/jnortiz/Analisa-SuSy/wiki)
 * [FAQ : General](https://github.com/jnortiz/Analisa-SuSy/wiki)
