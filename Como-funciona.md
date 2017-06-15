@@ -23,7 +23,7 @@ Return points: 2<BR/>
 Statements: 113<BR/>
 File: src\1.c<BR/>
 Functions/Methods: 2<BR/>
-     <DD>   Functions: 2<BR/>
+        Functions: 2<BR/>
         IF statements: 6<BR/>
         ELSE statements: 4<BR/>
         FOR loops: 1<BR/>
@@ -40,7 +40,7 @@ Functions/Methods: 2<BR/>
         Variables: 5<BR/>
         Return points: 2<BR/>
         Statements: 113<BR/>
-        Function: main<BR/> </DD>
+        Function: main<BR/> 
                 IF statements: 3<BR/>
                 ELSE statements: 1<BR/>
                 FOR loops: 0<BR/>
