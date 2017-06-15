@@ -2,11 +2,11 @@
 
 ## A saída pode ser na forma de CSV ou TSV (ideal para processamento) ou uma forma de árvore mais legível para humanos:
 
-Global ``
+Global <BR/>
 
-Files: 1 
-Functions: 2 
-IF statements: 6 
+Files: 1 <BR/>
+Functions: 2 <BR/>
+IF statements: 6 <BR/>
 #ELSE statements: 4 
 #FOR loops: 1
 RETURN statements: 3
