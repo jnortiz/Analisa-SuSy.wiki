@@ -4,77 +4,77 @@
 <PRE>
 Global 
 Files: 1 
-Functions: 2 <BR/>
-IF statements: 6 <BR/>
-#ELSE statements: 4 <BR/>
-#FOR loops: 1<BR/>
-RETURN statements: 3<BR/>
-WHILE loops: 1<BR/>
-SWITCH statements: 1<BR/>
-CASE statements: 4<BR/>
-DEFAULT statements: 1<BR/>
-LOGICAL AND operators: 0<BR/>
-LOGICAL OR operators: 1<BR/>
-TERNARY operators: 1<BR/>
-GOTO statements: 1<BR/>
-LABEL statements: 2<BR/>
-Variables: 5<BR/>
-Return points: 2<BR/>
-Statements: 113<BR/>
-File: src\1.c<BR/>
-Functions/Methods: 2<BR/>
-        Functions: 2<BR/>
-        IF statements: 6<BR/>
-        ELSE statements: 4<BR/>
-        FOR loops: 1<BR/>
-        RETURN statements: 3<BR/>
-        WHILE loops: 1<BR/>
-        SWITCH statements: 1<BR/>
-        CASE statements: 4<BR/>
-        DEFAULT statements: 1<BR/>
-        LOGICAL AND operators: 0<BR/>
-        LOGICAL OR operators: 1<BR/>
-        TERNARY operators: 1<BR/>
-        GOTO statements: 1<BR/>
-        LABEL statements: 2<BR/>
-        Variables: 5<BR/>
-        Return points: 2<BR/>
-        Statements: 113<BR/>
-        Function: main<BR/> 
-                IF statements: 3<BR/>
-                ELSE statements: 1<BR/>
-                FOR loops: 0<BR/>
-                RETURN statements: 2<BR/>
-                WHILE loops: 0<BR/>
-                SWITCH statements: 0<BR/>
-                CASE statements: 0<BR/>
-                DEFAULT statements: 0<BR/>
-                LOGICAL AND operators: 0<BR/>
-                LOGICAL OR operators: 0<BR/>
-                TERNARY operators: 0<BR/>
-                GOTO statements: 1<BR/>
-                LABEL statements: 2<BR/>
-                Variables: 0<BR/>
-                Return points: 1<BR/>
-                Statements: 27<BR/>
-                McCabe: 4<BR/>
-                Modified McCabe: 4<BR/>
-        Function: vain<BR/>
-                IF statements: 3<BR/>
-                ELSE statements: 3<BR/>
-                FOR loops: 1<BR/>
-                RETURN statements: 1<BR/>
-                WHILE loops: 1<BR/>
-                SWITCH statements: 1<BR/>
-                CASE statements: 4<BR/>
-                DEFAULT statements: 1<BR/>
-                LOGICAL AND operators: 0<BR/>
-                LOGICAL OR operators: 1<BR/>
-                TERNARY operators: 1<BR/>
-                GOTO statements: 0<BR/>
-                LABEL statements: 0<BR/>
-                Variables: 1<BR/>
-                Return points: 1<BR/>
-                Statements: 86<BR/>
-                McCabe: 12<BR/>
-                Modified McCabe: 9<BR/> </PRE>
+Functions: 2 
+IF statements: 6 
+#ELSE statements: 4 
+#FOR loops: 1
+RETURN statements: 3
+WHILE loops: 1
+SWITCH statements: 1
+CASE statements: 4
+DEFAULT statements: 1
+LOGICAL AND operators: 0
+LOGICAL OR operators: 1
+TERNARY operators: 1
+GOTO statements: 1
+LABEL statements: 2
+Variables: 5
+Return points: 2
+Statements: 113
+File: src\1.c
+Functions/Methods: 2
+        Functions: 2
+        IF statements: 6
+        ELSE statements: 4
+        FOR loops: 1
+        RETURN statements: 3
+        WHILE loops: 1
+        SWITCH statements: 1
+        CASE statements: 4
+        DEFAULT statements: 1
+        LOGICAL AND operators: 0
+        LOGICAL OR operators: 1
+        TERNARY operators: 1
+        GOTO statements: 1
+        LABEL statements: 2
+        Variables: 5
+        Return points: 2
+        Statements: 113
+        Function: main
+                IF statements: 3
+                ELSE statements: 1
+                FOR loops: 0
+                RETURN statements: 2
+                WHILE loops: 0
+                SWITCH statements: 0
+                CASE statements: 0
+                DEFAULT statements: 0
+                LOGICAL AND operators: 0
+                LOGICAL OR operators: 0
+                TERNARY operators: 0
+                GOTO statements: 1
+                LABEL statements: 2
+                Variables: 0
+                Return points: 1
+                Statements: 27
+                McCabe: 4
+                Modified McCabe: 4
+        Function: vain
+                IF statements: 3
+                ELSE statements: 3
+                FOR loops: 1
+                RETURN statements: 1
+                WHILE loops: 1
+                SWITCH statements: 1
+                CASE statements: 4
+                DEFAULT statements: 1
+                LOGICAL AND operators: 0
+                LOGICAL OR operators: 1
+                TERNARY operators: 1
+                GOTO statements: 0
+                LABEL statements: 0
+                Variables: 1
+                Return points: 1
+                Statements: 86
+                McCabe: 12
+                Modified McCabe: 9 </PRE>
