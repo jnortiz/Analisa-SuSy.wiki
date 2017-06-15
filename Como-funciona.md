@@ -2,8 +2,8 @@
 
 ## A saída pode ser na forma de CSV ou TSV (ideal para processamento) ou uma forma de árvore mais legível para humanos:
 <PRE>
-Global <BR/>
-Files: 1 <BR/>
+Global 
+Files: 1 
 Functions: 2 <BR/>
 IF statements: 6 <BR/>
 #ELSE statements: 4 <BR/>
