@@ -31,4 +31,16 @@ Exclui arquivos com nomes que terminam comment.he aqueles que terminam free.h
 
 Exclui todos os arquivos com nomes que terminam .h(provavelmente a maioria dos arquivos de cabeçalho)
 
+# Verificação de limites
+
+O CCSM inclui funcionalidades para verificar contra limites para métricas específicas. Para usar isso, um arquivo de limites deve ser especificado na linha de comando usando a --limitsopção, por exemplo
+
+<pre> --limits=limit_file.csv </pre>
+
+Consulte o formato do arquivo de limites para obter detalhes sobre como especificar o arquivo.
+
+Observe que o controle de verificação de limites não permite que regras complexas descrevam os limites. Sugere-se que esse comportamento seja suportado por um script personalizado dedicado que consome a saída TSV ou CSV do CCSM.
+
+O formato da saída da verificação de limites pode ser personalizado através da output-limit-warningsopção de linha de comando. Os valores suportados são:
+
 
