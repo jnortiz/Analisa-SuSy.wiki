@@ -9,6 +9,6 @@
 **Iniciando utilização**
 * [Métricas](https://github.com/jnortiz/Analisa-SuSy/wiki/M%C3%A9tricas)
 * [Como funciona](https://github.com/jnortiz/Analisa-SuSy/wiki/Como-funciona)
-* [Operations](https://github.com/jnortiz/Analisa-SuSy/wiki)
-* [Configuration](https://github.com/jnortiz/Analisa-SuSy/wiki)
-* [FAQ : General](https://github.com/jnortiz/Analisa-SuSy/wiki)
+* [Operations](https://github.com/jnortiz/Analisa-SuSy/wiki/Operações)
+* [Configuration](https://github.com/jnortiz/Analisa-SuSy/Configuração)
+* [FAQ : General](https://github.com/jnortiz/Analisa-SuSy/FAQ)
