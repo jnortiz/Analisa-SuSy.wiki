@@ -20,8 +20,8 @@ Learn more about [How It Works](https://github.com/jnortiz/Analisa-SuSy/wiki) an
 			<td>COMF</td>
 			<td>
 				<strong>Implementado - COMMENT_HIS_COMF</strong>
-				: Densidade do comentário. Razão de comentários para "declarações".
 			</td>
+                        <td> Densidade do comentário. Razão de comentários para "declarações" </td>
 		</tr>
 		<tr>
 			<td>2</td>
