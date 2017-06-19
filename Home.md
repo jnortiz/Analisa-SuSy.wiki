@@ -5,6 +5,7 @@ See: [Documents](https://drive.google.com/drive/folders/0B0GCXlrkAQIYTmt5WE14OVR
 ***
 
 Learn more about [How It Works](https://github.com/jnortiz/Analisa-SuSy/wiki) and [How To Use](https://github.com/jnortiz/Analisa-SuSy/wiki).
+#Suporte a Métricas
 <table>
 	<thead>
 		<tr>
