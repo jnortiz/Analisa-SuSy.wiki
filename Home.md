@@ -17,10 +17,10 @@ Learn more about [How It Works](https://github.com/jnortiz/Analisa-SuSy/wiki) an
 	</thead>
 	<tbody>
 		<tr>
-			<td>1</td>
+			<td>COMF</td>
 			<td>
-				<strong>FUNC_CNT</strong>
-				: Número de Funções.
+				<strong>Implementado - COMMENT_HIS_COMF</strong>
+				: Densidade do comentário. Razão de comentários para "declarações".
 			</td>
 		</tr>
 		<tr>
