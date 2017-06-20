@@ -1,6 +1,5 @@
 # Exemplo de Saída
 
-## A saída pode ser na forma de CSV ou TSV (ideal para processamento) ou uma forma de árvore mais legível para humanos:
 <PRE>
 Função:1
 	Número de funções: 10
