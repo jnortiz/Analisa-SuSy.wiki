@@ -2,79 +2,30 @@
 
 ## A saída pode ser na forma de CSV ou TSV (ideal para processamento) ou uma forma de árvore mais legível para humanos:
 <PRE>
-Global 
-Files: 1 
-Functions: 2 
-IF statements: 6 
-#ELSE statements: 4 
-#FOR loops: 1
-RETURN statements: 3
-WHILE loops: 1
-SWITCH statements: 1
-CASE statements: 4
-DEFAULT statements: 1
-LOGICAL AND operators: 0
-LOGICAL OR operators: 1
-TERNARY operators: 1
-GOTO statements: 1
-LABEL statements: 2
-Variables: 5
-Return points: 2
-Statements: 113
-File: src\1.c
-Functions/Methods: 2
-        Functions: 2
-        IF statements: 6
-        ELSE statements: 4
-        FOR loops: 1
-        RETURN statements: 3
-        WHILE loops: 1
-        SWITCH statements: 1
-        CASE statements: 4
-        DEFAULT statements: 1
-        LOGICAL AND operators: 0
-        LOGICAL OR operators: 1
-        TERNARY operators: 1
-        GOTO statements: 1
-        LABEL statements: 2
-        Variables: 5
-        Return points: 2
-        Statements: 113
-        Function: main
-                IF statements: 3
-                ELSE statements: 1
-                FOR loops: 0
-                RETURN statements: 2
-                WHILE loops: 0
-                SWITCH statements: 0
-                CASE statements: 0
-                DEFAULT statements: 0
-                LOGICAL AND operators: 0
-                LOGICAL OR operators: 0
-                TERNARY operators: 0
-                GOTO statements: 1
-                LABEL statements: 2
-                Variables: 0
-                Return points: 1
-                Statements: 27
-                McCabe: 4
-                Modified McCabe: 4
-        Function: vain
-                IF statements: 3
-                ELSE statements: 3
-                FOR loops: 1
-                RETURN statements: 1
-                WHILE loops: 1
-                SWITCH statements: 1
-                CASE statements: 4
-                DEFAULT statements: 1
-                LOGICAL AND operators: 0
-                LOGICAL OR operators: 1
-                TERNARY operators: 1
-                GOTO statements: 0
-                LABEL statements: 0
-                Variables: 1
-                Return points: 1
-                Statements: 86
-                McCabe: 12
-                Modified McCabe: 9 </PRE>
+Função:1
+	Número de funções: 10
+	Número de ocorrências de 'count': 5
+	Número de ocorrências de 'break': 2
+	Número de ocorrências de 'goto': 0
+	Número de ocorrências de 'continue': 1
+	Número de variáveis locais: 2
+	Número de ocorrências de 'return': 3
+	Densidade de comentários: 1
+	Complexidade ciclomática: 3
+	Número de chamadas únicas a funções: 0
+	Número de parâmetros da função: 12
+	Nível de aninhamento da função: 22
+	Vocabulário de Halstead: 2
+	Tamanho de Halstead: 2
+	Vocabulário de Halstead: 2
+	Dificuldade de Halstead: 2
+Função:2
+	Número de variáveis locais: 32
+	Número de parâmetros da função: 0
+	Nível de aninhamento da função: 1
+
+Legenda:
+XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+YYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYY
+Para mais informações sobre as métricas apresentadas acesse www.xxxxxxxx.br
+</PRE>
