@@ -8,8 +8,8 @@
 	<tbody>
 		<tr>
 			<td>
-				<strong>FUNC_CNT</strong>
-				: Número de Funções.
+				<strong>Número de Funções</strong>
+				: Exibe o número total de funções.
 			</td>
 		</tr>
 		<tr>
