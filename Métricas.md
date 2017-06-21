@@ -12,9 +12,9 @@
 			
 		</tr>
 <tr>
-			<td>CAMINHO</td>
-			<td>Implementado - FUNC_PATHS</td>
-                        <td>Número de caminhos de execução não cíclicos na função</td>
+			<td><Strong>Número de Ocorrências de 'Count':</Strong></td>
+                        <td>Exibe o número total de ocorrências de 'Count'</td>
+			
 		</tr>
 <tr>
 			<td>VAMOS PARA</td>
