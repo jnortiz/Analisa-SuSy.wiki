@@ -3,7 +3,7 @@
 		<tr>
 			<th>Código</th>
 			<th>Significado</th>
-		</tr>
+                </tr>
 	</thead>
 	<tbody>
 		<tr>
