@@ -2,7 +2,9 @@
 O **Analisa-SuSy** é uma ferramenta usada por linha de comando (sem interface gráfica) que gera relatórios em formato texto UTF-8 a partir da "análise estática de código" de arquivos texto, cujo seu conteúdo contenha algoritmos desenvolvidos na linguagem de programação C.
 
 ## Veja como é fácil utilizar o Analisa-SuSy
-![alt](https://github.com/jnortiz/Analisa-SuSy/commit/f8cacd238d6a5afd57e1251b04a163af0a18d3bd#diff-776ee906858328d58a9fe3aaa01f3aea)
+![alt](https://github.com/jnortiz/Analisa-SuSy/blob/f8cacd238d6a5afd57e1251b04a163af0a18d3bd/imagem1.png)
+![alt](https://github.com/jnortiz/Analisa-SuSy/blob/f8cacd238d6a5afd57e1251b04a163af0a18d3bd/imagem%202.png)
+![alt](https://github.com/jnortiz/Analisa-SuSy/blob/f8cacd238d6a5afd57e1251b04a163af0a18d3bd/imagem3.png)
 
 
 
