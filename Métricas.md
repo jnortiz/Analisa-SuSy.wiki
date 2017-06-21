@@ -7,7 +7,6 @@
 	</thead>
 	<tbody>
 		<tr>
-			
 			<td>
 				<strong>FUNC_CNT</strong>
 				: Número de Funções.
