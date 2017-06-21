@@ -1,128 +1,82 @@
 <table>
 	<thead>
 		<tr>
-			<th>Código</th>
-			<th>Significado</th>
-                </tr>
+			<th>Métrica</th>
+			<th>Descrição</th>
+               	</tr>
 	</thead>
 	<tbody>
 		<tr>
-			<td>
-				<strong>Número de Funções</strong>
-				: Exibe o número total de funções.
-			</td>
-		</tr>
-		<tr>
+			<td>Número de Funções: Exibe o número total de funções</td>
 			
-			<td>
-				<strong>KW_CASE_CNT</strong>
-				: número de aparições da palavra reservada CASE.
-			</td>
-		</tr>
-		<tr>
-			
-			<td>
-				<strong>KW_BREAK_CNT</strong>
-				:  número de aparições da palavra reservada BREAK.
-			</td>
-		</tr>
-		<tr>
-			
-			<td>
-				<strong>KW_GOTO_CNT</strong>
-				: número de aparições da palavra reservada GOTO.
-			</td>
-		</tr>
-		<tr>
-			
-			<td>
-				<strong>KW_CONTINUE_CNT</strong>
-				: número de aparições da palavra reservada CONTINUE.
-			</td>
-		</tr>
-		<tr>
-			
-			<td>
-				<strong>VAR_FILE_LOC_CNT</strong>
-				: declarações de variáveis locais no escopo de arquivo. Um indicativo de variáveis globais.
-			</td>
-		</tr>
-		<tr>
-			
-			<td>
-				<strong>RETURN_POINT_CNT</strong>
-				: pontos de retorno de uma função.
-			</td>
 		</tr>
 <tr>
-			
-			<td>
-				<strong>COMMENT_HIS_COMF</strong>
-				: densidade de comentários.
-			</td>
+			<td>CAMINHO</td>
+			<td>Implementado - FUNC_PATHS</td>
+                        <td>Número de caminhos de execução não cíclicos na função</td>
 		</tr>
 <tr>
-			
-			<td>
-				<strong>MCCABE</strong>
-				: complexidade ciclomática.
-			</td>
+			<td>VAMOS PARA</td>
+			<td>Implementado - KW_GOTO_CNTeRAW_KW_GOTO_CNT</td>
+                        <td>Número de declarações GOTO</td>
 		</tr>
 <tr>
-			
-			<td>
-				<strong>OP_FN_CALL_UNIQUE_CNT</strong>
-				: número de diferentes funções invocadas. Esta métrica pode ser usada para verificar se todas as funções implementadas foram invocadas.
-			</td>
+			<td>V (G)</td>
+			<td>Implementado - MCCABEeRAW_MCCABE</td>
+                        <td>Complexidade ciclomática</td>
 		</tr>
 <tr>
-			
-			<td>
-				<strong>STMT_HIS_PARAM</strong>
-				: número de parâmetros de uma função. Pode ser usado para averiguar se a implementação está de acordo com o especificado no cabeçalho.
-			</td>
+			<td>CHAMADA</td>
+			<td>Implementado - HIS_CALLING</td>
+                        <td>Número de funções diferentes que chamam esta função. Observe que as funções chamadas via ponteiro de função não são contadas.</td>
 		</tr>
 <tr>
-			
-			<td>
-				<strong>FUNC_NESTING</strong>
-				: nível de aninhamento.
-			</td>
+			<td>CHAMADAS</td>
+			<td>Implementado - OP_FN_CALL_UNIQUE_CNT</td>
+                        <td>Número de funções diferentes chamadas. Observe que as funções chamadas via ponteiro de função não são contadas</td>
 		</tr>
 <tr>
-			
-			<td>
-				<strong>HALSTEAD_VOCABULARY</strong>
-				: vocabulário do programa Halstead.
-			</td>
+			<td>PARAM</td>
+			<td>Implementado - STMT_HIS_PARAM</td>
+                        <td>Número de parâmetros da função. Observe que apenas uma variante desta métrica existe, pois os parâmetros ocultos nas macros ainda são parâmetros.</td>
 		</tr>
 <tr>
-			
-			<td>
-				<strong>HALSTEAD_LENGTH</strong>
-				: total de comprimento.
-			</td>
+			<td>STMT</td>
+			<td>Implementado - STMT_CNTeRAW_STMT_CNT</td>
+                        <td>Número de instruções por função.</td>
 		</tr>
 <tr>
-			
-			<td>
-				<strong>HALSTEAD_CALC_LENGTH</strong>
-				: Halstead calculou o comprimento do programa.
-			</td>
+			<td>NÍVEL</td>
+			<td>Implementado - FUNC_NESTING</td>
+                        <td>Profundidade de aninhamento dentro de uma função. Observe que HIS diz que isso é definido como "Níveis máximos de aninhamento dentro de uma função + 1", no entanto, o intervalo permitido é 0-4, o que não parece consistente. FUNC_DEPTHNesta implementação é zero para uma função vazia</td>
 		</tr>
 <tr>
-			
-			<td>
-				<strong>HALSTEAD_VOLUME</strong>
-				: métrica que pode ser utilizada para determinar a distribuição da complexidade do programa entre as funções.
-			</td>
+			<td>RETORNA</td>
+			<td>Implementado - RETURN_POINT_CNT</td>
+                        <td>Número de pontos de retorno em uma função. Observe que apenas uma variante desta métrica existe, pois os pontos de retorno escondidos nas macros ainda são pontos de retorno. Observe a Edição 54 com relação a essa métrica.</td>
 		</tr>
 <tr>
-			
-			<td>
-				<strong>HALSTEAD_DIFFICULTY</strong>
-				: Dificuldade Halstead.
-			</td>
+			<td>S</td>
+			<td>Não planejado</td>
+                        <td></td>
 		</tr>
-	</tbody>
-</table>
+<tr>
+			<td>VOCF</td>
+			<td>Implementado - HIS_VOCF</td>
+                        <td>Indicador de escopo da linguagem</td>
+		</tr>
+<tr>
+			<td>NOMV</td>
+			<td>Não planejado</td>
+                        <td></td>
+		</tr>
+<tr>
+			<td>NOMVPR</td>
+			<td>Não planejado</td>
+                        <td></td>
+		</tr>
+<tr>
+			<td>Ap_cg_cycle	</td>
+			<td>Não planejado</td>
+                        <td></td>
+		</tr>
