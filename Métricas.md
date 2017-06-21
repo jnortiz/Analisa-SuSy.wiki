@@ -7,7 +7,8 @@
 	</thead>
 	<tbody>
 		<tr>
-			<td>Número de Funções: Exibe o número total de funções</td>
+			<td><Strong>Número de Funções:</Strong></td>
+                        <td>Exibe o número total de funções</td>
 			
 		</tr>
 <tr>
