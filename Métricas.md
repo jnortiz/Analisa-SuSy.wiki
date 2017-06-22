@@ -9,13 +9,11 @@
 		<tr>
 			<td><Strong>Número de funções:</Strong></td>
                         <td>Exibe o número total de funções</td>
-			
 		</tr>
 
                 <tr>
 			<td><Strong>Número de ocorrências de 'count':</Strong></td>
                         <td>Exibe o número total de ocorrências de 'count'</td>
-			
 		</tr>
 
                 <tr>
