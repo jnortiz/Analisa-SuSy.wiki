@@ -1,5 +1,5 @@
-# Exemplos de Saída
-
+# Saída
+### Exemplo 1
 <PRE>
 Função 1
 	Densidade de comentários (> 0,2): 2
@@ -10,7 +10,8 @@ Função 2
 
 Para mais informações, acesse <a href="https://github.com/jnortiz/Analisa-SuSy/wiki/Métricas" target="_blank" >página</a> que descreve as métricas acima.
 </PRE>
-----
+
+### Exemplo 2
 <PRE>
 Função 1
 	Complexidade em termos de caminhos independentes (1-10): 5
