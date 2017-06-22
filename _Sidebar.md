@@ -1,5 +1,3 @@
-[![Join the chat at https://gitter.im/Analisa-SuSy/Lobby](https://badges.gitter.im/Analisa-SuSy/Lobby.svg)](https://gitter.im/Analisa-SuSy/Lobby?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
-
 **Introdução**
 * [Apresentação](https://github.com/jnortiz/Analisa-SuSy/wiki/Apresenta%C3%A7%C3%A3o)<br/>
 
