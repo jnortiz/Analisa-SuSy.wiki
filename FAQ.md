@@ -1,7 +1,7 @@
-<strong>Como instalar?</strong><br>
+# <strong>Como instalar?</strong><br>
 Consultar a página: Configurando o ambiente.
 
-<strong>Como executar?</strong><br>
+# <strong>Como executar?</strong><br>
 Consultar a página: Apresentação.
 
 <strong>Quais os tipos de métricas utilizados?</strong><br>
