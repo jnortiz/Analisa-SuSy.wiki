@@ -11,31 +11,36 @@
                         <td>Exibe o número total de funções</td>
 			
 		</tr>
+
                 <tr>
 			<td><Strong>Número de ocorrências de 'count':</Strong></td>
                         <td>Exibe o número total de ocorrências de 'count'</td>
 			
 		</tr>
+
                 <tr>
 			<td><Strong>Número de ocorrências de 'break':</Strong></td>
                         <td>Exibe o número total de ocorrências de 'break'</td>
 			
 		</tr>
+
                 <tr>
 			<td><Strong>Número de ocorrências de 'goto':</Strong></td>
                         <td>Exibe o número total de ocorrências de 'goto'</td>
 			
 		</tr>
+
                 <tr>
 			<td><Strong>Número de ocorrências de 'continue':</Strong></td>
                         <td>Exibe o número total de ocorrências de 'continue'</td>
 			
 		</tr>
+
                 <tr>
 			<td><Strong>Número de variáveis locais:</Strong></td>
                         <td>Exibe o número total de variáveis locais</td>
-			
 		</tr>
+
                 <tr>
 			<td><Strong>Número de ocorrências de 'return':</Strong></td>
                         <td>Exibe o número total de ocorrências de 'return'</td>
