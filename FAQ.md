@@ -1,7 +1,7 @@
-Como instalar? <br>
+Como instalar?<br>
 Consultar a página: Configurando o ambiente.
 
-Como executar? <br>
+Como executar?<br>
 Consultar a página: Apresentação.
 
 
