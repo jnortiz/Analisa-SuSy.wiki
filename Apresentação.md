@@ -15,7 +15,8 @@ O **Analisa-SuSy** é uma ferramenta usada por linha de comando (sem interface g
 
 
 ## Ajuda e Suporte da ferramenta
-A desenvolver.
+* O funcionamento do programa pode ser visto no tópico anterior: Veja como utilizar o Analisa-Susy
+* Definição de métricas pode ser vista na página: Métricas. 
 
 ## Sobre a ferramenta
 * Código livre, pode ser baixada e utilizada gratuitamente.
