@@ -37,5 +37,5 @@ Função 2
 	Número de parâmetros da função (0-5): 0
 	Nível de aninhamento da função (0-4): 1
 
-Para mais informações, acesse [página](https://github.com/jnortiz/Analisa-SuSy/wiki/Métricas) que descreve as métricas acima.
+Para mais informações, acesse <a href="https://github.com/jnortiz/Analisa-SuSy/wiki/Métricas" target="_blank" >página</a> que descreve as métricas acima.
 </PRE>
