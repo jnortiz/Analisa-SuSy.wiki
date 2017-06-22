@@ -28,3 +28,14 @@ XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 YYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYY
 Para mais informações sobre as métricas apresentadas acesse www.xxxxxxxx.br
 </PRE>
+----
+<PRE>
+Função 1
+	Densidade de comentários (> 0,2): 2
+Função 2
+	Número de variáveis globais: 32
+	Número de parâmetros da função (0-5): 0
+	Nível de aninhamento da função (0-4): 1
+
+Para mais informações, acesse [página](https://github.com/jnortiz/Analisa-SuSy/wiki/Métricas) que descreve as métricas acima.
+</PRE>
