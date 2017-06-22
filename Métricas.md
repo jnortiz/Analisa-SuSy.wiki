@@ -56,15 +56,18 @@
 		</tr>
                 <tr>
 			<td><Strong>Vocabulário de Halstead:</Strong></td>
-                        <td></td>
+                        <td>uma medida quantitativa da complexidade diretamente a partir dos
+operadores e os operandos contidos no módulo de um programa a partir do código fonte.</td>
 		</tr>
                 <tr>
 			<td><Strong>Tamanho de Halstead:</Strong></td>
-                        <td></td>
+                        <td>uma medida quantitativa da complexidade diretamente a partir dos
+operadores e os operandos contidos no módulo de um programa a partir do código fonte.</td>
 		</tr>
                 <tr>
 			<td><Strong>Dificuldade de Halstead:</Strong></td>
-                        <td></td>
+                        <td>uma medida quantitativa da complexidade diretamente a partir dos
+operadores e os operandos contidos no módulo de um programa a partir do código fonte.</td>
 		</tr>
 </tbody>
 </table>
