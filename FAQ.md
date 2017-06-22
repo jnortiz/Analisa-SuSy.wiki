@@ -1,7 +1,24 @@
-Como instalar?<br>
+<strong>Como instalar?</strong><br>
 Consultar a página: Configurando o ambiente.
 
-Como executar?<br>
+<strong>Como executar?</strong><br>
 Consultar a página: Apresentação.
 
+<strong>Quais os tipos de métricas utilizados?</strong>
+Consultar a página: Métricas.
 
+<strong>O que é Complexidade Ciclomática?</strong>
+Complexidade ciclomática (ou complexidade condicional) é uma métrica de software usada para indicar a complexidade de um programa de computador. Desenvolvida por Thomas J. McCabe em 1976, ela mede a quantidade de caminhos de execução independentes a partir de um código fonte.
+
+Essa complexidade é computada através do grafo de fluxo de controle do programa: os nós do grafo correspondem a grupos indivisíveis de comandos, e uma aresta direcionada conecta dois nós se o segundo comando pode ser executado imediatamente após o primeiro. A complexidade ciclomática também pode ser aplicada a funções, módulos, métodos ou classes individuais de um programa.
+
+A complexidade ciclomática de uma seção do código fonte é a quantidade de caminhos independentes pelo código. Por exemplo, se o código fonte não contém estruturas de controle senão sequenciais a complexidade é 1, já que há somente um caminho válido através do código. Se o código possui somente uma estrutura de seleção contendo somente uma condição, então há dois caminhos possíveis, aquele quando a condição é avaliada em verdadeiro, e aquele quando a condição é avaliada em falso.
+
+<strong>O que são métricas de Halstead?</strong>
+As métricas de complexidade de Halstead foram desenvolvidas por Maurice Halstead como um
+meio de determinar uma medida quantitativa da complexidade diretamente a partir dos
+operadores e os operandos contidos no módulo de um programa a partir do código fonte.
+Porque são aplicadas ao código, são mais freqüentemente utilizadas como métrica de
+manutenção. Contudo, existem evidências de que as métricas de Halstead também são úteis
+durante o desenvolvimento para avaliar a qualidade do código em aplicações computacionais
+densas ou para acompanhar as tendências de complexidade.
