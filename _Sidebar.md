@@ -8,6 +8,6 @@
 
 **Iniciando utilização**
 * [Métricas](https://github.com/jnortiz/Analisa-SuSy/wiki/M%C3%A9tricas)
-* [Como funciona](https://github.com/jnortiz/Analisa-SuSy/wiki/Como-funciona)
+* [Saída](https://github.com/jnortiz/Analisa-SuSy/wiki/Como-funciona)
 * [Operações](https://github.com/jnortiz/Analisa-SuSy/wiki/Opera%C3%A7%C3%B5es)
 * [FAQ : General](https://github.com/jnortiz/Analisa-SuSy/FAQ)
