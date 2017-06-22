@@ -67,8 +67,18 @@
 			
 		</tr>
 <tr>
-			<td><Strong>Nível de aninhamento da função:</Strong></td>
-                        <td>Exibe o número de aninhamentos de uma determinada função</td>
+			<td><Strong>Vocabulário de Halstead:</Strong></td>
+                        <td></td>
+			
+		</tr>
+<tr>
+			<td><Strong>Tamanho de Halstead:</Strong></td>
+                        <td></td>
+			
+		</tr>
+<tr>
+			<td><Strong>Dificuldade de Halstead:</Strong></td>
+                        <td></td>
 			
 		</tr>
 </tbody>
