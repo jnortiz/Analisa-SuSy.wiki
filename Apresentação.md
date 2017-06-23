@@ -7,6 +7,7 @@ Atualmente, o componente Analisa-SuSy está integrado ao SuSy em uma turma de de
 Na tarefa 99, o componente provê métricas de software para somente um código fonte em C. Na tarefa 98, por sua vez, as métricas são coletas para um conjunto de códigos fonte em C submetidos em conjunto. As tarefas são acessíveis pelos links:
 
 *[Tarefa 98](https://susy.ic.unicamp.br:9999/mc999/98)
+
 *[Tarefa 99](https://susy.ic.unicamp.br:9999/mc999/99)
 
 As páginas de submissão de tarefas são exemplificadas pelas imagens a seguir.
