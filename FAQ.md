@@ -1,5 +1,5 @@
 # <strong>Como instalar e executar o Analisa-SuSy?</strong><br>
-Consultar a página: [Configuração, instalação e execução](https://github.com/jnortiz/Analisa-SuSy/wiki/Configurando-ambiente).
+Consultar a página: [Configuração, instalação e execução](https://github.com/jnortiz/Analisa-SuSy/wiki/Configura%C3%A7%C3%A3o,-instala%C3%A7%C3%A3o-e-execu%C3%A7%C3%A3o).
 
 # <strong>Quais os tipos de métricas utilizados?</strong><br>
 Consultar a página: [Métricas](https://github.com/jnortiz/Analisa-SuSy/wiki/M%C3%A9tricas).
