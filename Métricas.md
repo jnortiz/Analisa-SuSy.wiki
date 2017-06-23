@@ -8,35 +8,35 @@
 	<tbody>
 		<tr>
 			<td><Strong>Número de funções:</Strong></td>
-                        <td>Exibe o número total de funções</td>
+                        <td>Exibe o número total de funções.</td>
 		</tr>
                 <tr>
 			<td><Strong>Número de ocorrências de 'case':</Strong></td>
-                        <td>Exibe o número total de ocorrências de 'case'</td>
+                        <td>Exibe o número total de ocorrências da palavra reservada 'case'.</td>
 		</tr>
                 <tr>
 			<td><Strong>Número de ocorrências de 'break':</Strong></td>
-                        <td>Exibe o número total de ocorrências de 'break'</td>
+                        <td>Exibe o número total de ocorrências da palavra reservada 'break'.</td>
 		</tr>
                 <tr>
 			<td><Strong>Número de ocorrências de 'goto':</Strong></td>
-                        <td>Exibe o número total de ocorrências de 'goto'</td>
+                        <td>Exibe o número total de ocorrências da palavra reservada 'goto'.</td>
 		</tr>
                 <tr>
 			<td><Strong>Número de ocorrências de 'continue':</Strong></td>
-                        <td>Exibe o número total de ocorrências de 'continue'</td>
+                        <td>Exibe o número total de ocorrências da palavra reservada 'continue'.</td>
 		</tr>
                 <tr>
 			<td><Strong>Número de variáveis globais:</Strong></td>
-                        <td>Exibe o número total de variáveis globais</td>
+                        <td>Exibe o número total de variáveis globais no escopo do programa.</td>
 		</tr>
                 <tr>
 			<td><Strong>Número de ocorrências de 'return':</Strong></td>
-                        <td>Exibe o número total de ocorrências de 'return'</td>
+                        <td>Exibe o número total de ocorrências da palavra reservada 'return'.</td>
 		</tr> 
                 <tr>
 			<td><Strong>Arquivos analisados:</Strong></td>
-                        <td>Exibe a quantidade de arquivos analisados no programa</td>
+                        <td>Exibe a quantidade de arquivos analisados no programa.</td>
 		</tr>
                 <tr>
 			<td><Strong>Complexidade em termos de caminhos independentes:</Strong></td>
