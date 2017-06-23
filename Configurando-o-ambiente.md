@@ -40,7 +40,9 @@ Neste caso, `nano` pode ser substituído pelo editor de texto de sua preferênci
 
 	`make`
 
-Caso o Analisa-SuSy seja instalado no ambiente de um usuário que não tem privilégio de *root*, no passo 5, adicione o caminho para o diretório de *build* no arquivo do sistema ~/.bashrc.
+Caso o Analisa-SuSy venha a ser instalado no ambiente de um usuário sem permissão de *root*, em vez de executar o passo 5, escreva `export PATH=$PATH:{dir_analisa-susy}/build/bin` no arquivo do sistema ~/.bashrc:
+
+	`nano ~/.bashrc`
 
 Neste ponto, o módulo CCSM deve estar instalado no sistema. Para testar a instalação do CCSM, tente executar o comando `ccsm` em um terminal a partir de qualquer localização no sistema de diretório.
 
