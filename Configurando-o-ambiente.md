@@ -45,7 +45,7 @@ Neste caso, `nano` pode ser substituído pelo editor de texto de sua preferênci
 
 Caso o Analisa-SuSy venha a ser instalado no ambiente de um usuário sem permissão de *root*, em vez de executar o passo 5, escreva `export PATH=$PATH:{dir_analisa-susy}/build/bin` no arquivo do sistema ~/.bashrc:
 
-	`nano ~/.bashrc`
+	nano ~/.bashrc
 
 Neste ponto, o módulo CCSM deve estar instalado no sistema. Para testar a instalação do CCSM, execute o comando `ccsm` em um terminal a partir de qualquer localização no sistema de diretórios.
 
@@ -65,4 +65,4 @@ Neste ponto, o módulo CCSM deve estar instalado no sistema. Para testar a insta
 
 Partindo da premissa que o módulo CCSM foi construído corretamente e que o repositório do projeto Analisa-SuSy foi clonado para o diretório `{proj_analisa-susy}`, o componente Analisa-SuSy pode ser executado em modo *standalone* via linha de comando:
 
-	`java -jar {proj_analisa-susy}/Analisa-SuSy/target/AnalisaSusy.jar -f {filepath}`
+	java -jar {proj_analisa-susy}/Analisa-SuSy/target/AnalisaSusy.jar -f {filepath}
