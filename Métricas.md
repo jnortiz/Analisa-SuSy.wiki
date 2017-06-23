@@ -1,3 +1,5 @@
+As métricas adotadas pelo componente Analisa-SuSy visam alunos que estejam cursando disciplinas introdutórias de programação de computadores ministradas usando a linguagem C. Mais especificamente, as métricas listadas a seguir concordam com os critérios de avaliação adotados no curso MC102 - Algoritmos e Programação de Computadores em 2017.
+
 <table>
 	<thead>
 		<tr>
