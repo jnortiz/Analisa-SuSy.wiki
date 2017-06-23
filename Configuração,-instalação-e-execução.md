@@ -79,4 +79,4 @@ Então, o componente Analisa-SuSy será executado através da seguinte linha de 
 
 	java -jar /home/user/Analisa-SuSy/target/AnalisaSusy.jar -f ../carregados.txt
 
-Como resultado, o Analisa-SuSy exibirá informações de métricas de software para os arquivos em linguagem C `prog1.c`, `prog2.c` e `prog2.h`.
+Como resultado, o Analisa-SuSy exibirá informações de métricas de software para os arquivos em linguagem C `prog1.c`, `prog2.c` e `prog2.h` no formato definido em [Saída](https://github.com/jnortiz/Analisa-SuSy/wiki/Sa%C3%ADda).
