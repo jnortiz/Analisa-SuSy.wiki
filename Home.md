@@ -6,7 +6,7 @@ Aqui você encontrará informações sobre as funcionalidades, configurações e
 ----
 Esse projeto é um requisito parcial para a conclusão da disciplina **MO409 - Engenharia de Software I - 2017/1** sob supervisão da prof. Eliane Martins.
 
-**Colaboradores deste projeto**:
+### Colaboradores deste projeto
 * Danilo Mandolesi Rios
 * Diego Marinho ALmeida
 * Evelyn Espinoza Taype
