@@ -7,6 +7,7 @@
 
 ***
 
+# Build e execução do Analisa-SuSy
 1. Clonando o repositório Analisa-SuSy:<br/>
 	`git@github.com:jnortiz/Analisa-SuSy.git`
 2. No diretório do projeto Analisa-SuSy, execute o comando:<br/>
