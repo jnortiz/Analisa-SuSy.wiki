@@ -27,4 +27,4 @@ As páginas de submissão de tarefas são exemplificadas pelas imagens a seguir.
 * Pode ser utilizado fora do SuSy em modo **standalone** com interface via linha de comando.
 * Compatível com os sistemas Linux, Windows e OSX.
 
-O público alvo da ferramenta é alunos e alunas iniciantes na programação de computadores e, mais especificamente, na programação com linguagem C. Sejam estudantes matriculados em disciplinas de introdução à programação de computadores, estudantes de iniciação científica ou aqueles desenvolvendo trabalhos de monografia e conclusão de curso.
+O público alvo da ferramenta são alunos e alunas iniciantes na programação de computadores e mais especificamente, na programação com linguagem C. Sejam estudantes matriculados em disciplinas de introdução à programação de computadores, estudantes de iniciação científica ou aqueles desenvolvendo trabalhos de monografia e conclusão de curso.
