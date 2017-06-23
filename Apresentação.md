@@ -2,7 +2,7 @@
 O **Analisa-SuSy** é um componente utilizado internamente ao [**SuSy - Submission System**](http://www.ic.unicamp.br/~susy/), sistema de submissão e correção automática de programas de alunos de disciplinas oferecidas pelo Instituto de Computação da UNICAMP, cujo propósito é coletar métricas estáticas de códigos escritos na linguagem C. O componente produz como resultado uma análise de uma seleção de métricas estáticas de software em um formato de saída simples e direto.
 
 ## Utilizando o Analisa-SuSy
-Atualmente, o componente Analisa-SuSy está integrado ao SuSy em uma turma de demonstração, conforme abaixo, e em uma turma da disciplina MC202 - Estrutura de Dados da UNICAMP. Nas instruções a seguir, o funcionamento do Analisa-SuSy é testado na disciplina demonstrativa MC999 em duas tarefas: a saber, tarefas 98 e 99. 
+Atualmente, o componente Analisa-SuSy está integrado ao SuSy em uma turma de demonstração, conforme abaixo, e em uma turma da disciplina MC202 - Estrutura de Dados da UNICAMP. Nas instruções a seguir, o funcionamento do Analisa-SuSy é testado na disciplina demonstrativa MC999 em duas tarefas com códigos 98 e 99. 
 
 Na tarefa 99, o componente provê métricas de software para somente um código fonte em C. Na tarefa 98, por sua vez, as métricas são coletas para um conjunto de códigos fonte em C submetidos em conjunto. As tarefas são acessíveis pelos links:
 
