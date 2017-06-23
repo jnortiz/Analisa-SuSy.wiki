@@ -4,7 +4,9 @@
 * GCC/G++ >= 4.8.0
 * Subversion 1.7
 * Python 2 >= 2.7
-* Maven
+* Maven 3.0.*
+* GNU Make 3.79.*
+* zlib >= 1.2.3.4
 
 ***
 
