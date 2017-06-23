@@ -1,11 +1,11 @@
 # <strong>Como instalar?</strong><br>
-Consultar a página: Configurando o ambiente.
+Consultar a página: [Configurando o ambiente](https://github.com/jnortiz/Analisa-SuSy/wiki/Configurando-ambiente).
 
 # <strong>Como executar?</strong><br>
-Consultar a página: Apresentação.
+Consultar a página: [Apresentação](https://github.com/jnortiz/Analisa-SuSy/wiki/Apresenta%C3%A7%C3%A3o).
 
 # <strong>Quais os tipos de métricas utilizados?</strong><br>
-Consultar a página: Métricas.
+Consultar a página: [Métricas](https://github.com/jnortiz/Analisa-SuSy/wiki/M%C3%A9tricas).
 
 # <strong>O que é Complexidade Ciclomática?</strong><br>
 Complexidade ciclomática (ou complexidade condicional) é uma métrica de software usada para indicar a complexidade de um programa de computador. Desenvolvida por Thomas J. McCabe em 1976, ela mede a quantidade de caminhos de execução independentes a partir de um código fonte.
