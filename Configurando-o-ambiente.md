@@ -52,8 +52,12 @@ Neste ponto, o módulo CCSM deve estar instalado no sistema. Para testar a insta
 # Instalação do Analisa-SuSy
 
 1. Clonando o repositório Analisa-SuSy:<br/>
-	`git@github.com:jnortiz/Analisa-SuSy.git`
+	`git clone git@github.com:jnortiz/Analisa-SuSy.git`
 2. No diretório do projeto Analisa-SuSy, execute o comando:<br/>
 	`mvn clean install -Dmaven.test.skip=true`
-3. Por fim, execute o Analisa-SuSy:<br/>
-`java -jar {dir_analisa-susy}/AnalisaSuSy.jar -f {filepath}`
+
+# Executando o Analisa-SuSy
+
+Partindo da premissa que o módulo CCSM foi construído corretamente e que o repositório do projeto Analisa-SuSy foi clonado para o diretório `{proj_analisa-susy}`, o componente Analisa-SuSy pode ser executado em modo *standalone* via linha de comando:
+
+	`java -jar {proj_analisa-susy}/Analisa-SuSy/target/AnalisaSusy.jar -f {filepath}`
