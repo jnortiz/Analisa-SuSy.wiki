@@ -1,7 +1,9 @@
-# Requisitos
-* Java 1.8
+# Requisitos de software
+* Java JDK 1.8
 * CMake
 * GCC/G++ >= 4.8.0
+* Subversion 1.7
+* Python 2 >= 2.7
 
 ***
 
