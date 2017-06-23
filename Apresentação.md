@@ -11,8 +11,8 @@ Na tarefa 99, o componente provê métricas de software para somente um código 
 
 As páginas de submissão de tarefas são exemplificadas pelas imagens a seguir.
 
+%![alt](https://github.com/jnortiz/Analisa-SuSy/blob/f8cacd238d6a5afd57e1251b04a163af0a18d3bd/imagem%202.png)
 ![alt](https://github.com/jnortiz/Analisa-SuSy/blob/f8cacd238d6a5afd57e1251b04a163af0a18d3bd/imagem1.png)
-![alt](https://github.com/jnortiz/Analisa-SuSy/blob/f8cacd238d6a5afd57e1251b04a163af0a18d3bd/imagem%202.png)
 ![alt](https://github.com/jnortiz/Analisa-SuSy/blob/f8cacd238d6a5afd57e1251b04a163af0a18d3bd/imagem3.png)
 
 ## Ajuda e Suporte da ferramenta
