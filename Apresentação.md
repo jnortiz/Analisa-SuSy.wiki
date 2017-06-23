@@ -9,7 +9,7 @@ Na tarefa 99, o componente provê métricas de software para somente um código 
 * [Tarefa 98](https://susy.ic.unicamp.br:9999/mc999/98)
 * [Tarefa 99](https://susy.ic.unicamp.br:9999/mc999/99)
 
-As páginas de submissão de tarefas são exemplificadas pelas imagens a seguir.
+As páginas de submissão de tarefas são exemplificadas pelas imagens a seguir. Exemplos de saídas dos componente Analisa-SuSy podem ser vistos na página [Saída](https://github.com/jnortiz/Analisa-SuSy/wiki/Sa%C3%ADda).
 
 ![alt](https://github.com/jnortiz/Analisa-SuSy/blob/f8cacd238d6a5afd57e1251b04a163af0a18d3bd/imagem1.png)
 ![alt](https://github.com/jnortiz/Analisa-SuSy/blob/f8cacd238d6a5afd57e1251b04a163af0a18d3bd/imagem3.png)
