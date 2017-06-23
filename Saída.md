@@ -1,4 +1,3 @@
-# Saída
 ### Exemplo 1
 <PRE>
 Função 1
