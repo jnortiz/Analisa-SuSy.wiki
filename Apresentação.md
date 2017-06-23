@@ -2,8 +2,10 @@
 O **ANALISA-SUSY** é um componente utilizado junto ao **SuSy® - Sistema de submissão e testes automáticos de programas de alunos das disciplinas do Instituto de Computação** cujo propósito é realizar "análises estáticas" de um código escrito na linguagem C.
 
 ## Veja como é fácil utilizar o Analisa-SuSy
+* Acessar o [SuSy](https://susy.ic.unicamp.br:9999/mc999/99)
 ![alt](https://github.com/jnortiz/Analisa-SuSy/blob/f8cacd238d6a5afd57e1251b04a163af0a18d3bd/imagem1.png)
 ![alt](https://github.com/jnortiz/Analisa-SuSy/blob/f8cacd238d6a5afd57e1251b04a163af0a18d3bd/imagem%202.png)
+* Acessar o [SuSy](https://susy.ic.unicamp.br:9999/mc999/98)
 ![alt](https://github.com/jnortiz/Analisa-SuSy/blob/f8cacd238d6a5afd57e1251b04a163af0a18d3bd/imagem3.png)
 
 ## Ajuda e Suporte da ferramenta
