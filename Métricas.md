@@ -59,11 +59,11 @@ As métricas adotadas pelo componente Analisa-SuSy visam alunos que estejam curs
                 <tr>
 		<tr>
 			<td><Strong>Tamanho da implementação</Strong></td>
-                        <td>Medida quantitativa da complexidade da implementação calculada a partir do número de operadores e operandos contidos no módulo de um programa a partir do código fonte.</td>
+                        <td>Volume de Halstead. Medida quantitativa da complexidade da implementação calculada a partir do número de operadores e operandos contidos no módulo de um programa a partir do código fonte.</td>
 		</tr>
                 <tr>
 			<td><Strong>Propensão a erros</Strong></td>
-                        <td>A medida de dificuldade está relacionada à dificuldade do programa de ser escrito ou entendido no processo de revisão e compartilhamento do código. O nível de dificuldade ou propensão a erros do programa é proporcional ao número de operadores únicos no programa. Ainda, tal métrica é proporcional à razão entre o número total de operandos e o número de operandos únicos. </td>
+                        <td>Dificuldade de Halstead. A medida de dificuldade está relacionada à dificuldade do programa de ser escrito ou entendido no processo de revisão e compartilhamento do código. O nível de dificuldade ou propensão a erros do programa é proporcional ao número de operadores únicos no programa. Ainda, tal métrica é proporcional à razão entre o número total de operandos e o número de operandos únicos. </td>
 		</tr>
 </tbody>
 </table>
