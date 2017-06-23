@@ -4,12 +4,15 @@ O **ANALISA-SUSY** é um componente utilizado internamente ao [**SuSy - Submissi
 ## Veja como é fácil utilizar o Analisa-SuSy
 Atualmente, o componente Analisa-SuSy está integrado ao SuSy em uma turma de demonstração, conforme abaixo, e em uma turma da disciplina MC202 - Estrutura de Dados da UNICAMP. Nas instruções a seguir, o funcionamento do Analisa-SuSy é testado na disciplina demonstrativa MC999 em duas tarefas: a saber, tarefas 98 e 99. 
 
-Na tarefa 98, o componente provê métricas de software para somente um código fonte em C. Na tarefa 99, as métricas são coletas para um conjunto de códigos fonte em C submetidos em conjunto.
+Na tarefa 99, o componente provê métricas de software para somente um código fonte em C. Na tarefa 98, por sua vez, as métricas são coletas para um conjunto de códigos fonte em C submetidos em conjunto. As tarefas são acessíveis pelos links:
 
-* Acessar o [SuSy](https://susy.ic.unicamp.br:9999/mc999/99)
+*[Tarefa 98](https://susy.ic.unicamp.br:9999/mc999/98)
+*[Tarefa 99](https://susy.ic.unicamp.br:9999/mc999/99)
+
+As páginas de submissão de tarefas são exemplificadas pelas imagens a seguir.
+
 ![alt](https://github.com/jnortiz/Analisa-SuSy/blob/f8cacd238d6a5afd57e1251b04a163af0a18d3bd/imagem1.png)
 ![alt](https://github.com/jnortiz/Analisa-SuSy/blob/f8cacd238d6a5afd57e1251b04a163af0a18d3bd/imagem%202.png)
-* Acessar o [SuSy](https://susy.ic.unicamp.br:9999/mc999/98)
 ![alt](https://github.com/jnortiz/Analisa-SuSy/blob/f8cacd238d6a5afd57e1251b04a163af0a18d3bd/imagem3.png)
 
 ## Ajuda e Suporte da ferramenta
