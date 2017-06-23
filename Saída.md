@@ -1,3 +1,7 @@
+Para as métricas definidas na página [Métricas](https://github.com/jnortiz/Analisa-SuSy/wiki/Métricas), algumas métricas são exibidas no contexto global do programa: número de funções, número de ocorrências das palavras reservadas do C case, break, goto e continue, e o número de variáveis globais. Considerando que o componente Analisa-SuSy coleta métricas de software para um conjunto de arquivos de entrada, a densidade de comentários é dada por arquivo submetido na linguagem C.
+
+No escopo de cada função do programa, são listados o número de pontos de retorno da função, o número de caminhos independentes do programa, isto é, a complexidade ciclomática, o número de chamadas para a função em questão, o número de parâmetros da função, o nível de aninhamento e, por fim, o tamanho da função e a propensão a erros. O tamanho da função é também referenciado como volume de Halstead. A propensão a erros é sinônimo de dificuldade de Halstead.
+
 ### Exemplo 1
 <PRE>
 Métricas globais
@@ -16,6 +20,7 @@ Função  main
 	Nível de aninhamento da função (0-4):  0
 	Tamanho da implementação (20-1000):  11,6
 	Propensão a erros:  0,6
+Para mais informações, acesse a <a href="https://github.com/jnortiz/Analisa-SuSy/wiki/Métricas" target="_blank" >página</a> que descreve as métricas acima.
 </PRE>
 
 ### Exemplo 2
