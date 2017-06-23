@@ -12,32 +12,32 @@
 
 Aqui, `{dir_analisa-susy}` é o caminho absoluto para a pasta em que as dependências do Analisa-SuSy foram salvas. As instruções a seguir assumem o sistema operacional Linux.
 
-1. Faça o *download* das dependências do Analisa-SuSy através do link abaixo. As dependências são o módulo [CCSM](https://github.com/bright-tools/ccsm) e a última versão do [projeto LLVM](http://llvm.org/) com data anterior à publicação do CCSM. O arquivo `Analisa-SuSy.zip` contém duas pastas: `llvm` e `ccsm`.<br/>
+1. Faça o *download* das dependências do Analisa-SuSy através do link abaixo. As dependências são o módulo [CCSM](https://github.com/bright-tools/ccsm) e a última versão do [projeto LLVM](http://llvm.org/) com data anterior à publicação do CCSM. O arquivo `Analisa-SuSy.zip` contém duas pastas: `llvm` e `ccsm`.
 
 padding-left: 4em;`wget http://http://www.ic.unicamp.br/~jheyne.ortiz/Analisa-SuSy.zip`
 
-2. Ajuste o *target* do Clang, o compilador do projeto LLVM, para a localização do módulo CCSM modificando a linha `set(CCSM_DIR {dir_analisa-susy}/ccsm)` com o devido valor de `{dir_analisa-susy}`:<br/>
+2. Ajuste o *target* do Clang, o compilador do projeto LLVM, para a localização do módulo CCSM modificando a linha `set(CCSM_DIR {dir_analisa-susy}/ccsm)` com o devido valor de `{dir_analisa-susy}`:
 
 	`nano {dir_analisa-susy}/llvm/tools/clang/tools/CMakeList.txt`
 
 Neste caso, `nano` pode ser substituído pelo editor de texto de sua preferência.
 
-3. Crie uma pasta que será o destino da *build* no mesmo diretório em que as dependências foram salvas:<br/>
+3. Crie uma pasta que será o destino da *build* no mesmo diretório em que as dependências foram salvas:
 
 	`mkdir {dir_analisa-susy}/build`
 
-4. Acesse o diretório de build criado no passo anterior e gere o makefile:<br/>
+4. Acesse o diretório de build criado no passo anterior e gere o makefile:
 
 	`cmake -G "Unix Makefiles" -DCMAKE_BUILD_TYPE=Release ../llvm`
 
-5. Adicione o CCSM ao *path* do sistema:<br/>
+5. Adicione o CCSM ao *path* do sistema:
 
 	`export PATH=$PATH:{dir_analisa-susy}/build/bin`<br>
 	`su`<br>
 	`echo "PATH=$PATH:{dir_analisa-susy}/build/bin" > /etc/profile.d/AnalisaSuSy.sh`<br>
 	`chmod 755 /etc/profile.d/AnalisaSuSy.sh`<br>
 
-7. Construa o pacote do CCSM:<br/>
+7. Construa o pacote do CCSM:
 
 	`make`
 
