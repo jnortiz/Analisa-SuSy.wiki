@@ -14,7 +14,7 @@ Aqui, `{dir_analisa-susy}` é o caminho absoluto para a pasta em que as dependê
 
 1. Faça o *download* das dependências do Analisa-SuSy através do link abaixo. As dependências são o módulo [CCSM](https://github.com/bright-tools/ccsm) e a última versão do [projeto LLVM](http://llvm.org/) com data anterior à publicação do CCSM. O arquivo `Analisa-SuSy.zip` contém duas pastas: `llvm` e `ccsm`.
 
-padding-left: 4em;`wget http://http://www.ic.unicamp.br/~jheyne.ortiz/Analisa-SuSy.zip`
+	`wget http://http://www.ic.unicamp.br/~jheyne.ortiz/Analisa-SuSy.zip`
 
 2. Ajuste o *target* do Clang, o compilador do projeto LLVM, para a localização do módulo CCSM modificando a linha `set(CCSM_DIR {dir_analisa-susy}/ccsm)` com o devido valor de `{dir_analisa-susy}`:
 
