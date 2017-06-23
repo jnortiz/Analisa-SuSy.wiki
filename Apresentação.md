@@ -11,21 +11,22 @@ Na tarefa 99, o componente provê métricas de software para somente um código 
 
 As páginas de submissão de tarefas são exemplificadas pelas imagens a seguir.
 
-%![alt](https://github.com/jnortiz/Analisa-SuSy/blob/f8cacd238d6a5afd57e1251b04a163af0a18d3bd/imagem%202.png)
 ![alt](https://github.com/jnortiz/Analisa-SuSy/blob/f8cacd238d6a5afd57e1251b04a163af0a18d3bd/imagem1.png)
 ![alt](https://github.com/jnortiz/Analisa-SuSy/blob/f8cacd238d6a5afd57e1251b04a163af0a18d3bd/imagem3.png)
 
-## Ajuda e Suporte da ferramenta
-* O funcionamento do programa pode ser visto na página: Veja como utilizar o Analisa-Susy
-* Instalação pode ser vista na página: [Configurando o ambiente](https://github.com/jnortiz/Analisa-SuSy/wiki/Configurando-ambiente).
-* Definição de métricas pode ser vista na página: [Métricas](https://github.com/jnortiz/Analisa-SuSy/wiki/M%C3%A9tricas).
+## Ajuda e suporte da ferramenta
 
-## Sobre o componente
-* Escrito em Java.
-* Utiliza em seu núcleo a ferramenta [CCSM](https://github.com/bright-tools/ccsm) - Ferramenta para coletar métricas simples do código C.
-* Código livre, pode ser baixada e utilizada gratuitamente.
-* Pode ser utilizada fora do SuSy em modo **Standalone** por linha de comando (sem interface gráfica).
-* Funciona no Linux, Windows e OSX.
+* O funcionamento do programa pode ser visto na página: Veja como utilizar o Analisa-Susy
+* Os passos de instalação podem serem vistos na página: [Configurando o ambiente](https://github.com/jnortiz/Analisa-SuSy/wiki/Configurando-ambiente).
+* As métricas avaliadas pelo Analisa-SuSy estão definidas na página: [Métricas](https://github.com/jnortiz/Analisa-SuSy/wiki/M%C3%A9tricas).
+
+## Sobre o componente Analisa-SuSy
+* Escrito na linguagem Java.
+* Desenvolvido utilizando as metodologias BDD (Behavior-Driven Development) e Scrum.
+* Utiliza em seu núcleo a ferramenta [CCSM](https://github.com/bright-tools/ccsm), que coleta métricas simples do código C, métricas de [Halstead](http://www.verifysoft.com/en_halstead_metrics.html) e [HIS](https://www.google.com.br/url?sa=t&rct=j&q=&esrc=s&source=web&cd=2&cad=rja&uact=8&ved=0ahUKEwih5LyDlNTUAhUDOJAKHbNIBdIQFggtMAE&url=http%3A%2F%2Fdocplayer.net%2F6136232-His-source-code-metrics.html&usg=AFQjCNHOZs3Jda9QCYXG0UJ-URaFkegpIg).
+* Código livre: download, uso e modificações livres e gratuitos.
+* Pode ser utilizado fora do SuSy em modo **standalone** com interface via linha de comando.
+* Compatível com os sistemas Linux, Windows e OSX.
 
 O público alvo da ferramenta são alunos iniciantes a tecnologia da linguagem C, e que estão necessitando escrever algoritmos para disciplinas ou um trabalho de conclusão de curso.
 
