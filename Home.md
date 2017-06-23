@@ -8,7 +8,7 @@ Esse projeto é um requisito parcial para a conclusão da disciplina **MO409 - E
 
 ### Colaboradores deste projeto
 * Danilo Mandolesi Rios
-* Diego Marinho ALmeida
+* Diego Marinho Almeida
 * Evelyn Espinoza Taype
 * Jheyne Nayara Ortiz
 * Lilian Regina C. Chagas
