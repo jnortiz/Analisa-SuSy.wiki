@@ -9,7 +9,7 @@
 
 # Build das dependências do Analisa-SuSy
 
-Assuma que `{dir_analisa-susy}` é o caminho absoluto para a pasta em que as dependências do Analisa-SuSy foram salvas. As instruções a seguir assumem o sistema operacional Linux.
+Aqui, `{dir_analisa-susy}` é o caminho absoluto para a pasta em que as dependências do Analisa-SuSy foram salvas. As instruções a seguir assumem o sistema operacional Linux.
 
 1. Faça o *download* das dependências do Analisa-SuSy através do link abaixo. As dependências são o módulo [CCSM](https://github.com/bright-tools/ccsm) e a última versão do [projeto LLVM](http://llvm.org/) com data anterior à publicação do CCSM. O arquivo `Analisa-SuSy.zip` contém duas pastas: `llvm` e `ccsm`.<br/>
 	`wget http://http://www.ic.unicamp.br/~jheyne.ortiz/Analisa-SuSy.zip`
