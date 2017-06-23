@@ -66,3 +66,17 @@ Neste ponto, o módulo CCSM deve estar instalado no sistema. Para testar a insta
 Partindo da premissa que o módulo CCSM foi construído corretamente e que o repositório do projeto Analisa-SuSy foi clonado para o diretório `{proj_analisa-susy}`, o componente Analisa-SuSy pode ser executado em modo *standalone* via linha de comando:</br>
 
 	java -jar {proj_analisa-susy}/Analisa-SuSy/target/AnalisaSusy.jar -f {filepath}
+
+Na linha de comando acima, `{filepath}` é o caminho absoluto para um arquivo de entrada. Esse arquivo de entrada deve conter o caminho absoluto para arquivos de texto com extensão `.c` ou `.h` a serem analisados pelo Analisa-SuSy. Por exemplo, suponha um arquivo com nome `carregados.txt` cujo caminho absoluto é `/home/user/Analisa-SuSy/carregados.txt`. Ainda, suponha que o conteúdo do arquivo `carregados.txt` é:
+
+	> /home/user/c_files/prog1.c
+	> /home/user/c_files/prog2.c
+	> /home/user/c_files/prog2.h
+
+e que o componente Analisa-SuSy esteja instalado na `home` do usuário `user`.
+
+Então, o componente Analisa-SuSy será executado através da seguinte linha de comando:
+
+	java -jar /home/user/Analisa-SuSy/target/AnalisaSusy.jar -f ../carregados.txt
+
+Como resultado, o Analisa-SuSy exibirá informações de métricas de software para os arquivos em linguagem C `prog1.c`, `prog2.c` e `prog2.h`.
