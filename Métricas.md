@@ -42,7 +42,7 @@ As métricas adotadas pelo componente Analisa-SuSy visam alunos que estejam curs
 		</tr> 
                 <tr>
 			<td><Strong>Complexidade em termos de caminhos independentes</Strong></td>
-                        <td>Métrica usada para indicar a complexidade de um programa de computador. Desenvolvida por Thomas J. McCabe em 1976, ela mede a quantidade de caminhos de execução independentes a partir de um código fonte.</td>
+                        <td>Complexidade ciclomática. Métrica usada para indicar a complexidade de um programa de computador. Desenvolvida por Thomas J. McCabe em 1976, ela mede a quantidade de caminhos de execução independentes a partir de um código fonte.</td>
 		</tr>
                 <tr>
 			<td><Strong>Número de chamadas para esta função</Strong></td>
