@@ -9,28 +9,32 @@ As métricas adotadas pelo componente Analisa-SuSy visam alunos que estejam curs
 	</thead>
 	<tbody>
 		<tr>
-			<td><Strong>Número de funções:</Strong></td>
+			<td><Strong>Número de funções</Strong></td>
                         <td>Exibe o número total de funções.</td>
 		</tr>
                 <tr>
-			<td><Strong>Número de ocorrências de 'case':</Strong></td>
+			<td><Strong>Número de ocorrências de 'case'</Strong></td>
                         <td>Exibe o número total de ocorrências da palavra reservada 'case'.</td>
 		</tr>
                 <tr>
-			<td><Strong>Número de ocorrências de 'break':</Strong></td>
+			<td><Strong>Número de ocorrências de 'break'</Strong></td>
                         <td>Exibe o número total de ocorrências da palavra reservada 'break'.</td>
 		</tr>
                 <tr>
-			<td><Strong>Número de ocorrências de 'goto':</Strong></td>
+			<td><Strong>Número de ocorrências de 'goto'</Strong></td>
                         <td>Exibe o número total de ocorrências da palavra reservada 'goto'.</td>
 		</tr>
                 <tr>
-			<td><Strong>Número de ocorrências de 'continue':</Strong></td>
+			<td><Strong>Número de ocorrências de 'continue'</Strong></td>
                         <td>Exibe o número total de ocorrências da palavra reservada 'continue'.</td>
 		</tr>
                 <tr>
-			<td><Strong>Número de variáveis globais:</Strong></td>
+			<td><Strong>Número de variáveis globais</Strong></td>
                         <td>Exibe o número total de variáveis globais no escopo do programa.</td>
+		</tr>
+                <tr>
+			<td><Strong>Densidade de comentários</Strong></td>
+                        <td>A densidade de comentários é medida para cada arquivo submetido na solução da tarefa e é calculada como a razão entre o número de expressões e o número de comentários.</td>
 		</tr>
                 <tr>
 			<td><Strong>Número de ocorrências de 'return':</Strong></td>
