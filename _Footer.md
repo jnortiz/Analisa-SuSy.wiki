@@ -1,1 +1,1 @@
-Project for Institute of Computing (IC) - University of Campinas - UNICAMP
+Project for: Institute of Computing (IC) of the University of Campinas (UNICAMP).
