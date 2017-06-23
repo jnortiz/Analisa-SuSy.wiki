@@ -1,23 +1,15 @@
 # O que é o Analisa-SuSy?
-O **Analisa-SuSy** é uma ferramenta usada por linha de comando (sem interface gráfica) que gera relatórios em formato texto UTF-8 a partir da "análise estática de código" de arquivos texto, cujo seu conteúdo contenha algoritmos desenvolvidos na linguagem de programação C.
+O **Analisa-SuSy** é um componente utilizado junto ao **SuSy® - Sistema de submissão e testes automáticos de programas de alunos das disciplinas do Instituto de Computação** cujo propósito é realizar "análises estáticas" de um código escrito na linguagem C.
 
 ## Veja como é fácil utilizar o Analisa-SuSy
 ![alt](https://github.com/jnortiz/Analisa-SuSy/blob/f8cacd238d6a5afd57e1251b04a163af0a18d3bd/imagem1.png)
 ![alt](https://github.com/jnortiz/Analisa-SuSy/blob/f8cacd238d6a5afd57e1251b04a163af0a18d3bd/imagem%202.png)
 ![alt](https://github.com/jnortiz/Analisa-SuSy/blob/f8cacd238d6a5afd57e1251b04a163af0a18d3bd/imagem3.png)
 
-
-
-
-
-
-
-
-
 ## Ajuda e Suporte da ferramenta
-* O funcionamento do programa pode ser visto no tópico anterior: Veja como utilizar o Analisa-Susy
-* Definição de métricas pode ser vista na página: Métricas.
-* Instalação pode ser vista na página: Configurando o ambiente.
+* O funcionamento do programa pode ser visto na página: Veja como utilizar o Analisa-Susy
+* Instalação pode ser vista na página: [Configurando o ambiente](https://github.com/jnortiz/Analisa-SuSy/wiki/Configurando-ambiente).
+* Definição de métricas pode ser vista na página: [Métricas](https://github.com/jnortiz/Analisa-SuSy/wiki/M%C3%A9tricas).
 
 ## Sobre a ferramenta
 * Código livre, pode ser baixada e utilizada gratuitamente.
