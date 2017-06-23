@@ -16,7 +16,7 @@ As páginas de submissão de tarefas são exemplificadas pelas imagens a seguir.
 
 ## Ajuda e suporte da ferramenta
 
-* Os passos de configuração, instalação e execução do Analisa-SuSy podem serem vistos na página: [Configurando o ambiente](https://github.com/jnortiz/Analisa-SuSy/wiki/Configurando-ambiente).
+* Os passos de configuração, instalação e execução do Analisa-SuSy podem serem vistos na página: [Configurando o ambiente](https://github.com/jnortiz/Analisa-SuSy/wiki/Configura%C3%A7%C3%A3o,-instala%C3%A7%C3%A3o-e-execu%C3%A7%C3%A3o).
 * As métricas avaliadas pelo Analisa-SuSy estão definidas na página: [Métricas](https://github.com/jnortiz/Analisa-SuSy/wiki/M%C3%A9tricas).
 
 ## Sobre o componente Analisa-SuSy
