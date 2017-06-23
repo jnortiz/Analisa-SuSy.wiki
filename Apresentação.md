@@ -11,9 +11,13 @@ O **Analisa-SuSy** é um componente utilizado junto ao **SuSy® - Sistema de sub
 * Instalação pode ser vista na página: [Configurando o ambiente](https://github.com/jnortiz/Analisa-SuSy/wiki/Configurando-ambiente).
 * Definição de métricas pode ser vista na página: [Métricas](https://github.com/jnortiz/Analisa-SuSy/wiki/M%C3%A9tricas).
 
-## Sobre a ferramenta
+## Sobre o componente
+* Escrito em Java.
+* Utiliza em seu núcleo a ferramenta [CCSM](https://github.com/bright-tools/ccsm) - Ferramenta para coletar métricas simples do código C.
 * Código livre, pode ser baixada e utilizada gratuitamente.
+* Pode ser utilizada fora do SuSy em modo **Standalone** por linha de comando (sem interface gráfica).
 * Funciona no Linux, Windows e OSX.
-* Você é Professor, Estudante, Desenvolvedor ou Usuário? Veja como você pode contribuir com o projeto.
 
 O público alvo da ferramenta são alunos iniciantes a tecnologia da linguagem C, e que estão necessitando escrever algoritmos para disciplinas ou um trabalho de conclusão de curso.
+
+Você é Professor, Estudante, Desenvolvedor ou Usuário? Veja como você pode contribuir com o projeto.
