@@ -61,6 +61,8 @@ Neste ponto, o módulo CCSM deve estar instalado no sistema. Para testar a insta
 
 	`mvn clean install -Dmaven.test.skip=true`
 
+Após esse passo, a pasta `target` deverá ser criada contendo o arquivo `.jar` a ser executado no passo a seguir.
+
 # Executando o Analisa-SuSy
 
 Partindo da premissa que o módulo CCSM foi construído corretamente e que o repositório do projeto Analisa-SuSy foi clonado para o diretório `{proj_analisa-susy}`, o componente Analisa-SuSy pode ser executado em modo *standalone* via linha de comando:</br>
