@@ -22,3 +22,6 @@ Porque são aplicadas ao código, são mais freqüentemente utilizadas como mét
 manutenção. Contudo, existem evidências de que as métricas de Halstead também são úteis
 durante o desenvolvimento para avaliar a qualidade do código em aplicações computacionais
 densas ou para acompanhar as tendências de complexidade.
+
+# <strong>O que são métricas de HIS?</strong><br>
+HIS, acrônimo para Hersteller Initiative Software, é uma iniciativa de fábricas de software que, a partir de 2005, elaborou um [documento](http://docplayer.net/6136232-His-source-code-metrics.html) com recomendações a cerca de métricas de software a serem adotadas na avaliação de um software. Neste documento, limites e valores são sugeridos como sendo os valores ideias para um determinado conjunto de métricas. Na saída do componente Analisa-SuSy, algumas métricas de HIS e seus valores esperado são exibidos, a saber, o número de pontos de retorno e de parâmetros de uma função.
