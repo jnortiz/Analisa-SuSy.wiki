@@ -8,6 +8,6 @@ A ideia principal desse projeto foi para a conclusão na disciplina MO409 - Enge
 ### Orientadora
 Eliane Martins
 ### Instituto
-[Instituto de Computação (IC)](www.ic.unicamp.br)
+<a href="www.ic.unicamp.br" target="_blank" >Instituto de Computação (IC)</a>
 ### Universidade
-[Universidade Estadual de Campinas (UNICAMP)](www.unicamp.br)
+<a href="www.unicamp.br" target="_blank" >Universidade Estadual de Campinas (UNICAMP)</a>
