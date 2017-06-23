@@ -69,9 +69,9 @@ Partindo da premissa que o módulo CCSM foi construído corretamente e que o rep
 
 Na linha de comando acima, `{filepath}` é o caminho absoluto para um arquivo de entrada. Esse arquivo de entrada deve conter o caminho absoluto para arquivos de texto com extensão `.c` ou `.h` a serem analisados pelo Analisa-SuSy. Por exemplo, suponha um arquivo com nome `carregados.txt` cujo caminho absoluto é `/home/user/Analisa-SuSy/carregados.txt`. Ainda, suponha que o conteúdo do arquivo `carregados.txt` é:
 ```
-	> /home/user/c_files/prog1.c
-	> /home/user/c_files/prog2.c
-	> /home/user/c_files/prog2.h
+	/home/user/c_files/prog1.c
+	/home/user/c_files/prog2.c
+	/home/user/c_files/prog2.h
 ```
 e que o componente Analisa-SuSy esteja instalado na `home` do usuário `user`.
 
