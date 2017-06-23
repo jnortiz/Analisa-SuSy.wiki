@@ -46,6 +46,8 @@ Caso o Analisa-SuSy venha a ser instalado no ambiente de um usuário sem permiss
 
 Neste ponto, o módulo CCSM deve estar instalado no sistema. Para testar a instalação do CCSM, execute o comando `ccsm` em um terminal a partir de qualquer localização no sistema de diretórios.
 
+***
+
 # Instalação do Analisa-SuSy
 
 1. Clonando o repositório Analisa-SuSy:<br/>
