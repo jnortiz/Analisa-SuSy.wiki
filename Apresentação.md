@@ -1,5 +1,5 @@
 # O que é o Analisa-SuSy?
-O **ANALISA-SUSY** é um componente utilizado junto ao **SuSy® - Sistema de submissão e testes automáticos de programas de alunos das disciplinas do Instituto de Computação** cujo propósito é coletar "métricas estáticas" de qualquer código escrito na linguagem C. Devolvendo o resultado analisado das "métricas estáticas" em um formato de saída simples e direto.
+O **ANALISA-SUSY** é um componente utilizado internamente ao **SuSy® - Sistema de submissão e testes automáticos de programas de alunos das disciplinas do Instituto de Computação** cujo propósito é coletar "métricas estáticas" de qualquer código escrito na linguagem C. Devolvendo o resultado analisado das "métricas estáticas" em um formato de saída simples e direto.
 
 ## Veja como é fácil utilizar o Analisa-SuSy
 * Acessar o [SuSy](https://susy.ic.unicamp.br:9999/mc999/99)
