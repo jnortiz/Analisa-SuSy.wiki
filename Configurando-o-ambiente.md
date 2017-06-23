@@ -31,8 +31,10 @@ Neste caso, `nano` pode ser substituído pelo editor de texto de sua preferênci
 
 5. Adicione o CCSM ao *path* do sistema:<br/>
 
-	export PATH=$PATH:{dir_analisa-susy}/build/bin
-	echo "PATH=$PATH:{dir_analisa-susy}/build/bin" > /etc/profile.d/AnalisaSuSy.sh && chmod 755 /etc/profile.d/AnalisaSuSy.sh
+	`export PATH=$PATH:{dir_analisa-susy}/build/bin`
+	`su`
+	`echo "PATH=$PATH:{dir_analisa-susy}/build/bin" > /etc/profile.d/AnalisaSuSy.sh`
+	`chmod 755 /etc/profile.d/AnalisaSuSy.sh`
 
 7. Construa o pacote do CCSM:<br/>
 
