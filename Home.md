@@ -4,7 +4,7 @@ Aqui você encontrará informações sobre as funcionalidades, configurações e
 É sua primeira visita? Então, leia a página de [Apresentação](https://github.com/jnortiz/Analisa-SuSy/wiki/Apresenta%C3%A7%C3%A3o).
 
 ----
-A ideia principal desse projeto foi para a conclusão na disciplina MO409 - Engenharia de Software I - 2017/1.
+A ideia principal desse projeto como requisito parcial para a conclusão na disciplina **MO409 - Engenharia de Software I - 2017/1**.
 
 ### Orientadora
 Eliane Martins
