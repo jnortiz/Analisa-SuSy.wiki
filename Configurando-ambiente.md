@@ -7,23 +7,33 @@
 
 ***
 
-# Build e execução do Analisa-SuSy
-1. Clonando o repositório Analisa-SuSy:<br/>
-	`git@github.com:jnortiz/Analisa-SuSy.git`
-2. No diretório do projeto Analisa-SuSy, execute o comando:<br/>
-	`mvn clean install -Dmaven.test.skip=true`
-3. Ajuste o *target* do Clang para a localização do módulo CCSM:<br/>
+# Build das dependências do Analisa-SuSy
+
+Assuma que `{dir_analisa-susy}` é o caminho absoluto para a pasta em que as dependências do Analisa-SuSy foram salvas.
+
+1. Faça o *download* das dependências do Analisa-SuSy, que são o módulo [CCSM](https://github.com/bright-tools/ccsm) e a última versão do [projeto LLVM](http://llvm.org/) com data anterior à publicação do CCSM. O arquivo `Analisa-SuSy.zip` contém duas pastas: `llvm` e `ccsm`.<br/>
+	wget http://http://www.ic.unicamp.br/~jheyne.ortiz/Analisa-SuSy.zip
+2. Ajuste o *target* do Clang, o compilador do projeto LLVM, para a localização do módulo CCSM:<br/>
 	`nano {dir_analisa-susy}/llvm/tools/clang/tools/CMakeList.txt`
-4. Crie uma pasta que será o destino da *build*:<br/>
+3. Crie uma pasta que será o destino da *build* no mesmo diretório em que as dependências foram salvas:<br/>
 	`mkdir {dir_analisa-susy}/build`
-5. Acesse o diretório de build criado no passo anterior e gere o makefile:<br/>
+4. Acesse o diretório de build criado no passo anterior e gere o makefile:<br/>
 	`cmake -G "Unix Makefiles" -DCMAKE_BUILD_TYPE=Release ../llvm`
-6. Adicione o CCSM ao *path* do sistema:<br/>
+5. Adicione o CCSM ao *path* do sistema:<br/>
 	export PATH=$PATH:{dir_analisa-susy}/build/bin
 	echo "PATH=$PATH:{dir_analisa-susy}/build/bin" > /etc/profile.d/AnalisaSuSy.sh && chmod 755 /etc/profile.d/AnalisaSuSy.sh
 7. Construa o pacote do CCSM:<br/>
 	`make`
-8. Por fim, execute o Analisa-SuSy:<br/>
-`java -jar {dir_analisa-susy}/AnalisaSuSy.jar -f {filepath}`
 
-Caso o Analisa-SuSy seja instalado no ambiente de um usuário que não tem privilégio de *root*, no passo 6, adicione o caminho para o diretório de *build* no arquivo do sistema ~/.bashrc.
+Caso o Analisa-SuSy seja instalado no ambiente de um usuário que não tem privilégio de *root*, no passo 5, adicione o caminho para o diretório de *build* no arquivo do sistema ~/.bashrc.
+
+Neste ponto, o módulo CCSM deve estar instalado no sistema. Para testar a instalação do CCSM, tente executar o comando `ccsm` em um terminal a partir de qualquer localização no sistema de diretório.
+
+### Instalação do Analisa-SuSy
+
+1. Clonando o repositório Analisa-SuSy:<br/>
+	`git@github.com:jnortiz/Analisa-SuSy.git`
+2. No diretório do projeto Analisa-SuSy, execute o comando:<br/>
+	`mvn clean install -Dmaven.test.skip=true`
+3. Por fim, execute o Analisa-SuSy:<br/>
+`java -jar {dir_analisa-susy}/AnalisaSuSy.jar -f {filepath}`
