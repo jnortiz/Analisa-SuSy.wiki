@@ -62,8 +62,7 @@ operadores e os operandos contidos no módulo de um programa a partir do código
 		</tr>
                 <tr>
 			<td><Strong>Propensão a erros:</Strong></td>
-                        <td>uma medida quantitativa da complexidade diretamente a partir dos
-operadores e os operandos contidos no módulo de um programa a partir do código fonte.</td>
+                        <td>A medida de dificuldade está relacionada à dificuldade do programa para escrever ou entender, por exemplo, ao fazer uma revisão de código.O nível de dificuldade ou propensão ao erro (D) do programa é proporcional ao número de operadores únicos no programa. Também é proporcional à ração entre o número total de operandos e o número de operandos únicos (ou seja, se os mesmos operandos são usados ​​muitas vezes no programa, é mais propenso a erros). </td>
 		</tr>
 </tbody>
 </table>
