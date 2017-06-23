@@ -6,5 +6,5 @@
 
 **Utilização**
 * [Métricas](https://github.com/jnortiz/Analisa-SuSy/wiki/M%C3%A9tricas)
-* [Saída](https://github.com/jnortiz/Analisa-SuSy/wiki/Como-funciona)
+* [Saída](https://github.com/jnortiz/Analisa-SuSy/wiki/Sa%C3%ADda)
 * [FAQ:Dúvidas](https://github.com/jnortiz/Analisa-SuSy/wiki/FAQ)
