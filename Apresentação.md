@@ -24,7 +24,7 @@ As páginas de submissão de tarefas são exemplificadas pelas imagens a seguir.
 * Desenvolvido utilizando as metodologias BDD (Behavior-Driven Development) e Scrum.
 * Utiliza em seu núcleo a ferramenta [CCSM](https://github.com/bright-tools/ccsm), que coleta métricas simples do código C, métricas de [Halstead](http://www.verifysoft.com/en_halstead_metrics.html) e [HIS](https://www.google.com.br/url?sa=t&rct=j&q=&esrc=s&source=web&cd=2&cad=rja&uact=8&ved=0ahUKEwih5LyDlNTUAhUDOJAKHbNIBdIQFggtMAE&url=http%3A%2F%2Fdocplayer.net%2F6136232-His-source-code-metrics.html&usg=AFQjCNHOZs3Jda9QCYXG0UJ-URaFkegpIg).
 * Código livre: download, uso e modificações livres e gratuitos.
-* Pode ser utilizado fora do SuSy em modo **standalone** com interface via linha de comando.
+* Pode ser utilizado fora do SuSy em modo *standalone* com interface via linha de comando.
 * Compatível com os sistemas Linux, Windows e OSX.
 
 O público alvo da ferramenta são alunos e alunas iniciantes na programação de computadores e mais especificamente, na programação com linguagem C. Sejam estudantes matriculados em disciplinas de introdução à programação de computadores, estudantes de iniciação científica ou aqueles desenvolvendo trabalhos de monografia e conclusão de curso.
