@@ -4,14 +4,16 @@ No escopo de cada função do programa, o número de pontos de retorno da funç�
 
 ### Exemplo 1
 <PRE>
+Aviso(s):
+	O arquivo de código test.error não pertence a linguagem C.
+
 Métricas globais
-	Número de funções:  1
+	Número de funções:  2
 	Número de ocorrências de 'case':  0
 	Número de ocorrências de 'break':  0
 	Número de ocorrências de 'goto':  0
 	Número de ocorrências de 'continue':  0
 	Número de variáveis globais:  0
-	Densidade de comentários (> 0,2):  1
 Função  main
 	Número de ocorrências de 'return':  1
 	Complexidade em termos de caminhos independentes (1-10):  1
@@ -27,29 +29,76 @@ Para mais informações, acesse a <a href="https://github.com/jnortiz/Analisa-Su
 ### Exemplo 2
 <PRE>
 Métricas globais
-	Número de funções:  2
-	Número de ocorrências de 'case':  0
-	Número de ocorrências de 'break':  0
+	Número de funções:  8
+	Número de ocorrências de 'case':  8
+	Número de ocorrências de 'break':  10
 	Número de ocorrências de 'goto':  0
 	Número de ocorrências de 'continue':  0
-	Número de variáveis globais:  0
-	Densidade de comentários (> 0,2):  0,8
-Função  mult
+	Número de variáveis globais:  2
+Função  absolute_value
+	Número de ocorrências de 'return':  1
+	Complexidade em termos de caminhos independentes (1-10):  2
+	Número de chamadas para esta função (> 0):  1
+	Número de parâmetros da função (0-5):  1
+	Nível de aninhamento da função (0-4):  1
+	Tamanho da implementação (20-1000):  30
+	Propensão a erros:  4,1
+Função  basicStrategy
+	Número de ocorrências de 'return':  1
+	Complexidade em termos de caminhos independentes (1-10):  7
+	Número de chamadas para esta função (> 0):  1
+	Número de parâmetros da função (0-5):  2
+	Nível de aninhamento da função (0-4):  2
+	Tamanho da implementação (20-1000):  523,1
+	Propensão a erros:  3,8
+Função  blackjack
 	Número de ocorrências de 'return':  1
 	Complexidade em termos de caminhos independentes (1-10):  9
 	Número de chamadas para esta função (> 0):  1
-	Número de parâmetros da função (0-5):  8
+	Número de parâmetros da função (0-5):  1
+	Nível de aninhamento da função (0-4):  3
+	Tamanho da implementação (20-1000):  253,4
+	Propensão a erros:  2,4
+Função  crupie
+	Número de ocorrências de 'return':  1
+	Complexidade em termos de caminhos independentes (1-10):  2
+	Número de chamadas para esta função (> 0):  1
+	Número de parâmetros da função (0-5):  2
+	Nível de aninhamento da função (0-4):  1
+	Tamanho da implementação (20-1000):  78,8
+	Propensão a erros:  1,7
+Função  hit
+	Número de ocorrências de 'return':  1
+	Complexidade em termos de caminhos independentes (1-10):  10
+	Número de chamadas para esta função (> 0):  2
+	Número de parâmetros da função (0-5):  2
 	Nível de aninhamento da função (0-4):  2
-	Tamanho da implementação (20-1000):  559,9
-	Propensão a erros:  7,5
+	Tamanho da implementação (20-1000):  504,3
+	Propensão a erros:  3,5
 Função  main
 	Número de ocorrências de 'return':  1
-	Complexidade em termos de caminhos independentes (1-10):  8
+	Complexidade em termos de caminhos independentes (1-10):  21
 	Número de chamadas para esta função (> 0):  0
 	Número de parâmetros da função (0-5):  0
-	Nível de aninhamento da função (0-4):  2
-	Tamanho da implementação (20-1000):  1053,6
-	Propensão a erros:  3,8
+	Nível de aninhamento da função (0-4):  8
+	Tamanho da implementação (20-1000):  2415,4
+	Propensão a erros:  6,7
+Função  printCards
+	Número de ocorrências de 'return':  1
+	Complexidade em termos de caminhos independentes (1-10):  5
+	Número de chamadas para esta função (> 0):  1
+	Número de parâmetros da função (0-5):  1
+	Nível de aninhamento da função (0-4):  1
+	Tamanho da implementação (20-1000):  353
+	Propensão a erros:  3,5
+Função  valor
+	Número de ocorrências de 'return':  1
+	Complexidade em termos de caminhos independentes (1-10):  10
+	Número de chamadas para esta função (> 0):  3
+	Número de parâmetros da função (0-5):  1
+	Nível de aninhamento da função (0-4):  3
+	Tamanho da implementação (20-1000):  500,1
+	Propensão a erros:  10
 
 Para mais informações, acesse a <a href="https://github.com/jnortiz/Analisa-SuSy/wiki/Métricas" target="_blank" >página</a> que descreve as métricas acima.
 </PRE>
