@@ -15,7 +15,7 @@ Métricas globais
 	Número de ocorrências de 'continue':  0
 	Número de variáveis globais:  0
 Função  main
-	Número de ocorrências de 'return':  1
+	Número de ocorrências de 'return' (0-1):  1
 	Complexidade em termos de caminhos independentes (1-10):  1
 	Número de chamadas para esta função (> 0):  0
 	Número de parâmetros da função (0-5):  0
@@ -36,7 +36,7 @@ Métricas globais
 	Número de ocorrências de 'continue':  0
 	Número de variáveis globais:  14
 Função  approx_equal
-	Número de ocorrências de 'return':  1
+	Número de ocorrências de 'return' (0-1):  1
 	Complexidade em termos de caminhos independentes (1-10):  4
 	Número de chamadas para esta função (> 0):  1
 	Número de parâmetros da função (0-5):  3
@@ -44,7 +44,7 @@ Função  approx_equal
 	Tamanho da implementação (20-1000):  138,3
 	Propensão a erros:  3,6
 Função  decode
-	Número de ocorrências de 'return':  1
+	Número de ocorrências de 'return' (0-1):  1
 	Complexidade em termos de caminhos independentes (1-10):  2
 	Número de chamadas para esta função (> 0):  1
 	Número de parâmetros da função (0-5):  1
@@ -52,7 +52,7 @@ Função  decode
 	Tamanho da implementação (20-1000):  301,8
 	Propensão a erros:  3,3
 Função  encode
-	Número de ocorrências de 'return':  2
+	Número de ocorrências de 'return' (0-1):  2
 	Complexidade em termos de caminhos independentes (1-10):  5
 	Número de chamadas para esta função (> 0):  1
 	Número de parâmetros da função (0-5):  2
@@ -60,7 +60,7 @@ Função  encode
 	Tamanho da implementação (20-1000):  432,4
 	Propensão a erros:  4,9
 Função  generate_complex_number
-	Número de ocorrências de 'return':  1
+	Número de ocorrências de 'return' (0-1):  1
 	Complexidade em termos de caminhos independentes (1-10):  1
 	Número de chamadas para esta função (> 0):  1
 	Número de parâmetros da função (0-5):  0
@@ -68,7 +68,7 @@ Função  generate_complex_number
 	Tamanho da implementação (20-1000):  129,4
 	Propensão a erros:  3,5
 Função  gram_schmidt
-	Número de ocorrências de 'return':  1
+	Número de ocorrências de 'return' (0-1):  1
 	Complexidade em termos de caminhos independentes (1-10):  8
 	Número de chamadas para esta função (> 0):  1
 	Número de parâmetros da função (0-5):  4
@@ -76,7 +76,7 @@ Função  gram_schmidt
 	Tamanho da implementação (20-1000):  1105,6
 	Propensão a erros:  2,7
 Função  gram_schmidt_for_mu_16
-	Número de ocorrências de 'return':  1
+	Número de ocorrências de 'return' (0-1):  1
 	Complexidade em termos de caminhos independentes (1-10):  10
 	Número de chamadas para esta função (> 0):  1
 	Número de parâmetros da função (0-5):  4
@@ -84,7 +84,7 @@ Função  gram_schmidt_for_mu_16
 	Tamanho da implementação (20-1000):  1192,2
 	Propensão a erros:  2,1
 Função  lll_reduction
-	Número de ocorrências de 'return':  2
+	Número de ocorrências de 'return' (0-1):  2
 	Complexidade em termos de caminhos independentes (1-10):  16
 	Número de chamadas para esta função (> 0):  1
 	Número de parâmetros da função (0-5):  2
@@ -92,7 +92,7 @@ Função  lll_reduction
 	Tamanho da implementação (20-1000):  3138
 	Propensão a erros:  4,1
 Função  main
-	Número de ocorrências de 'return':  1
+	Número de ocorrências de 'return' (0-1):  1
 	Complexidade em termos de caminhos independentes (1-10):  2
 	Número de chamadas para esta função (> 0):  0
 	Número de parâmetros da função (0-5):  0
@@ -100,7 +100,7 @@ Função  main
 	Tamanho da implementação (20-1000):  199
 	Propensão a erros:  2,1
 Função  print_matrix
-	Número de ocorrências de 'return':  1
+	Número de ocorrências de 'return' (0-1):  1
 	Complexidade em termos de caminhos independentes (1-10):  3
 	Número de chamadas para esta função (> 0):  0
 	Número de parâmetros da função (0-5):  1
@@ -108,7 +108,7 @@ Função  print_matrix
 	Tamanho da implementação (20-1000):  150,1
 	Propensão a erros:  2,2
 Função  reduce
-	Número de ocorrências de 'return':  1
+	Número de ocorrências de 'return' (0-1):  1
 	Complexidade em termos de caminhos independentes (1-10):  4
 	Número de chamadas para esta função (> 0):  1
 	Número de parâmetros da função (0-5):  4
@@ -116,7 +116,7 @@ Função  reduce
 	Tamanho da implementação (20-1000):  510,8
 	Propensão a erros:  3,3
 Função  root_of_unity
-	Número de ocorrências de 'return':  1
+	Número de ocorrências de 'return' (0-1):  1
 	Complexidade em termos de caminhos independentes (1-10):  1
 	Número de chamadas para esta função (> 0):  1
 	Número de parâmetros da função (0-5):  1
@@ -124,7 +124,7 @@ Função  root_of_unity
 	Tamanho da implementação (20-1000):  24
 	Propensão a erros:  2
 Função  rounding
-	Número de ocorrências de 'return':  2
+	Número de ocorrências de 'return' (0-1):  2
 	Complexidade em termos de caminhos independentes (1-10):  2
 	Número de chamadas para esta função (> 0):  1
 	Número de parâmetros da função (0-5):  1
@@ -132,7 +132,7 @@ Função  rounding
 	Tamanho da implementação (20-1000):  69,1
 	Propensão a erros:  3,6
 Função  scalar_product
-	Número de ocorrências de 'return':  1
+	Número de ocorrências de 'return' (0-1):  1
 	Complexidade em termos de caminhos independentes (1-10):  2
 	Número de chamadas para esta função (> 0):  2
 	Número de parâmetros da função (0-5):  2
@@ -140,7 +140,7 @@ Função  scalar_product
 	Tamanho da implementação (20-1000):  110,3
 	Propensão a erros:  3,5
 Função  setup_alpha_into_A
-	Número de ocorrências de 'return':  1
+	Número de ocorrências de 'return' (0-1):  1
 	Complexidade em termos de caminhos independentes (1-10):  3
 	Número de chamadas para esta função (> 0):  1
 	Número de parâmetros da função (0-5):  2
@@ -148,7 +148,7 @@ Função  setup_alpha_into_A
 	Tamanho da implementação (20-1000):  300,8
 	Propensão a erros:  3,1
 Função  test_encoding_decoding
-	Número de ocorrências de 'return':  1
+	Número de ocorrências de 'return' (0-1):  1
 	Complexidade em termos de caminhos independentes (1-10):  1
 	Número de chamadas para esta função (> 0):  1
 	Número de parâmetros da função (0-5):  1
@@ -156,7 +156,7 @@ Função  test_encoding_decoding
 	Tamanho da implementação (20-1000):  83,7
 	Propensão a erros:  0,4
 Função  test_several_values
-	Número de ocorrências de 'return':  1
+	Número de ocorrências de 'return' (0-1):  1
 	Complexidade em termos de caminhos independentes (1-10):  2
 	Número de chamadas para esta função (> 0):  1
 	Número de parâmetros da função (0-5):  0
